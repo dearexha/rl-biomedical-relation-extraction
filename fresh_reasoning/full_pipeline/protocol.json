@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    3407,
+    3408
+  ],
+  "runtime": {
+    "torch": "2.9.0+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.19.1"
+  },
+  "baseline_f1": 0.7708842042993953,
+  "max_baseline_drop": 0.03,
+  "max_dev_invalid_fraction": 0.01,
+  "protocol": "full-official-train-direct-v1",
+  "arms": [
+    "direct"
+  ],
+  "epochs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "teacher_required": false,
+  "human_review_required": false,
+  "selection": "All eligible official Train pairs; no exclusions, cap or rebalancing",
+  "test_inference": false,
+  "grpo_required": true
+}

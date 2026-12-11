@@ -1,0 +1,27 @@
+{
+  "protocol": "fresh-student-continuation-v1",
+  "parent_run": "/cephfs/user/s07drexh/rl_biored/fresh_reasoning/runs/fresh_student_20261102_114919_SHHf",
+  "files": {
+    "frozen/manifest.json": "42c91b49ad0916953e37f6f5a6088ead2ec7318d64307600a5ee9bb55e55a083",
+    "gold_targets/manifest.json": "3122e3c27418e7707b6ed31e337002aa1f8e4bf8535783a3b4ab1fc175daa54a",
+    "models.json": "fe5908b3b4bccbf884aad35aa3173348b0894a0e152fe525d406a405a8b0b918",
+    "student_cpu_completed.json": "dc39bee747ca4a0fea56d02889c7a630ccdac49f937ed8988aefbb0b1bca2a16",
+    "student_baseline_report.json": "ea8b532e7556df958f57e13912b11589192b30db26e65e295d5fbbafd5556f6a",
+    "replay_tests_completed.json": "dabba3af1f005ec7eec9bc0bb75f8a257ea0813fa379db1ee9b5951e3981d569",
+    "dag_student/code.tar.gz": "73c2910b4cdff346746360408b2428bba255c7e989d3e8d8e2488e938b0202a0",
+    "train_3407/completed.json": "d24c94928eefb403d8c89806ff21b548c13c76b0062bd9b7da4b142135567cc4",
+    "sft_dev_3407/completed.json": "f57cb7ec10aa553583fa07b4bd901d98d23db1767cde061ca445ff0df7e83763",
+    "sft_dev_3407/signature.json": "770ff92a512f87db0041cd50e31c73b6c321f565681d8fb5e0b60e05a4155b20",
+    "sft_dev_3407/summary.json": "77fe0d87aba3976f22c3c71b2ac946f000e5ab80644c92fc297cb132d446c9c1",
+    "sft_dev_3407/rows.jsonl": "9806b6a15c28361e47e7c2e77ddc6a265b0660b23131accf637a353ce42d1222",
+    "train_3408/completed.json": "b1cb2db1aa2accc9537146bcc54a7a91575e437229366c9e3b615a41dcfd0201",
+    "sft_dev_3408/completed.json": "e17b470d7c3ab19a6b785bfaefe86ab00924828b14ded049c870531c256a2f65",
+    "sft_dev_3408/signature.json": "f3279e1307bed4bd6efb43a86382ad36dfa17078335a60de50efda2efbf0f368",
+    "sft_dev_3408/summary.json": "c00aa355f26ecba51a420c09c98e0c40445f2dd9e57b5a205794d27e4c942b7e",
+    "sft_dev_3408/rows.jsonl": "13497f67766e837258949021f7110b8addd5fb0167c9f8a66a4d8342ebe2d12c"
+  },
+  "expected_dev_f1": {
+    "3407": 0.7848858959970071,
+    "3408": 0.7568825126017836
+  }
+}

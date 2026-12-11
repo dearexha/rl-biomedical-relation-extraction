@@ -1,0 +1,71 @@
+{
+  "protocol": "direct-to-reasoning-conversion-v1",
+  "experiment": "convert",
+  "approved": "Owner request 2026-11-20: build the two checks first (mixed-group rate of the label-first model; one epoch converting direct model A to reasoning-first)",
+  "seed": 3407,
+  "arms": {
+    "think": "reasoning (1-3 sentences) then decision",
+    "label_first": "decision then reasoning; sampled in the signal probe only, never trained here"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "smoke_required": false,
+  "question": "Can a strong direct model be turned into a reasoning-first model without losing its score, and does the result still give GRPO a learning signal?",
+  "conversion": {
+    "start": "Direct model A, seed 3407 (all Train pairs, five SFT epochs; frozen adapter of the final evaluation)",
+    "targets": "Reasoning-first targets from the union1 traces of loop part 2 (the traces SFT 2 was trained on)",
+    "pairs": "all frozen Train pairs, once",
+    "learning_rate": 2e-05,
+    "one_factor_comparison": "SFT 2 of loop part 2: same pairs, traces, loss weights, learning rate and one epoch, but started from the original model with a new adapter"
+  },
+  "phases": {
+    "r_convert": {
+      "part": null,
+      "prompts_per_update": 4,
+      "grpo": false,
+      "beta": null,
+      "parent": "imported",
+      "arm": "think",
+      "traces": "union1",
+      "learning_rate": 2e-05
+    }
+  },
+  "probes": {
+    "label_first_A": {"model": "label_first", "arm": "label_first", "part": "A", "seen_in_training": true, "stream": 20},
+    "label_first_B": {"model": "label_first", "arm": "label_first", "part": "B", "seen_in_training": false, "stream": 21},
+    "converted_B": {"model": "converted", "arm": "think", "part": "B", "seen_in_training": true, "stream": 22}
+  },
+  "continuation_learning_rate": 5e-06,
+  "checkpoint_interval": 1000,
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.2,
+    "predicted_relation_share": [0.05, 0.8],
+    "on_violation": "stop_cleanly"
+  },
+  "references": {
+    "direct_A_3407_dev": 0.8239,
+    "sft2_restart_dev": 0.5342,
+    "sft2_continue_dev": 0.5302,
+    "sft1_think_dev": 0.375,
+    "sft1_label_first_dev": 0.7308,
+    "mixed_groups_sft1_think_A": 0.8145,
+    "mixed_groups_sft1_think_B": 0.7932,
+    "mixed_groups_direct_held_out_B": [0.0955, 0.0718],
+    "mixed_groups_direct_seen": 0.002,
+    "mixed_groups_during_grpo2": 0.3468
+  },
+  "rule": "Dev and Train only: no Test and no BC8 inference. Nothing is selected by this package; it measures one Dev score and three mixed-group rates for the owner's design decision.",
+  "rubric": "Unchanged SYSTEM text of fresh_reasoning/targets.py",
+  "test_inference": false
+}

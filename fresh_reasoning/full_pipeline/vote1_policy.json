@@ -1,0 +1,35 @@
+{
+  "protocol": "direct-one-epoch-vote-v1",
+  "experiment": "vote1",
+  "approved": "Owner approval 2026-11-22: vote E4' of four one-epoch direct models on all Train pairs, so that the vote is comparable to the one-epoch explanation models; seeds 3407 and 3408 are the epoch-1 adapters of the five-epoch run of model A, seeds 3409 and 3410 are trained here; threshold 2 of 4 taken from the registered vote E4, not chosen again on Dev; model B (extra pass at 5e-6) is not a member; the old E4 stays reported as registered",
+  "question": "Does a vote of one-epoch direct models beat its single members, and how does it compare with the registered five-epoch vote E4?",
+  "seeds": [3407, 3408, 3409, 3410],
+  "imported_seeds": [3407, 3408],
+  "trained_seeds": [3409, 3410],
+  "epochs": 1,
+  "learning_rate": 2e-05,
+  "smoke_required": false,
+  "equivalence": "Constant learning rate without warmup and a per-epoch shuffle seeded by seed + epoch - 1: the epoch-1 adapter of the five-epoch run is the adapter a one-epoch run with the same seed would produce (up to GPU nondeterminism); its recorded training order is checked against that rule",
+  "rule": {
+    "min_votes": 2,
+    "members": 4,
+    "decision": "Relation if at least 2 of the 4 members say Relation",
+    "origin": "Threshold of the registered vote E4 (ensemble_registration_2026-11-14.md); not chosen again on Dev"
+  },
+  "final": {
+    "splits": ["test", "bc8"],
+    "rule": "Members and threshold are fixed by the freeze receipt before any Test or BC8 inference. Each member is evaluated once per split; the vote is computed from these decisions and reconciled with the released scorer. The results choose nothing."
+  },
+  "training_keys": ["model_id", "enable_thinking", "max_length", "lora_rank", "lora_alpha", "learning_rate", "weight_decay", "gradient_accumulation", "loss_weights", "segmentation", "scope"],
+  "gpu_jobs": 4,
+  "priority": -20,
+  "references": {
+    "e4_five_epoch_dev": 0.8454,
+    "e4_five_epoch_test": 0.8043,
+    "e4_five_epoch_bc8": 0.7522,
+    "direct_A_epoch1_dev": {"3407": 0.83354, "3408": 0.80648},
+    "direct_A_test": 0.7923,
+    "direct_A_bc8": 0.7433
+  },
+  "test_inference": true
+}

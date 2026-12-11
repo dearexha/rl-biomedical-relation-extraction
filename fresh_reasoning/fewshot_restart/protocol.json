@@ -1,0 +1,58 @@
+{
+  "protocol": "fewshot-4b-all-candidate-v1",
+  "authorized": "User requested implementation of reset plan, 2026-11-07",
+  "critic_role": "diagnostic_only",
+  "explanation_quality": "weak supervision; not independently validated",
+  "human_review_required": false,
+  "semantic_gate_passed": false,
+  "label_agreement_is_explanation_quality": false,
+  "selection_seed": 3407,
+  "budget": null,
+  "epochs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    3407,
+    3408
+  ],
+  "arms": [
+    "direct",
+    "reasoning"
+  ],
+  "baseline_f1": 0.7708842042993953,
+  "max_baseline_drop": 0.03,
+  "max_dev_invalid_fraction": 0.01,
+  "epoch_selection": "mean official Dev Relation F1 across both arms and both seeds; earliest exact tie",
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 3407
+  },
+  "automatic_continuation": true,
+  "test_inference": false,
+  "runtime": {
+    "torch": "2.9.0+cu128",
+    "transformers": "4.57.6",
+    "peft": "0.19.1"
+  },
+  "teacher_context": 32768,
+  "teacher_max_tokens": 256,
+  "teacher_attempts": 1,
+  "selection": "structure and gold correctness only; semantic faithfulness not established",
+  "grpo_required": true,
+  "runtime_packages": {
+    "torch": "2.9.0",
+    "torchaudio": "2.9.0",
+    "torchvision": "0.24.0",
+    "transformers": "4.57.6",
+    "peft": "0.19.1",
+    "accelerate": "1.15.0",
+    "trl": "0.28.0",
+    "vllm": "0.12.0",
+    "numpy": "2.2.6",
+    "datasets": "4.5.0"
+  }
+}

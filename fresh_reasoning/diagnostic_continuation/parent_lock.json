@@ -1,0 +1,31 @@
+{
+  "parent_run": "/cephfs/user/s07drexh/rl_biored/fresh_reasoning/runs/experiment_reset_a_x6lqx28q",
+  "dag": 10887,
+  "report_archive_sha256": "6ce0c92729795c9b12f0b9fe22bd7241a74fd917d01db94a19031e79e8564bac",
+  "files": {
+    "frozen/manifest.json": "c0e31109df6edf4e83986ab0f24267bc6422d557ca77cbcfd3419e7b57d25e9a",
+    "targets/manifest.json": "349d4018d4f21c03363a3c9cde80e021252ee18a0f4077e4a3e92d692b835696",
+    "models.json": "05164dbef0ffc799e60e6dcfb1b6e6392d8a2d3c98d6c662f349d417c97ddbe1",
+    "selection.json": "c6d98fcacda49a35e7edce13c8e29d988ec5ed9439b1fc0ae2eb0b0299fbaa51",
+    "comparison.json": "e1fe183b624de87ed943e661b37781717b48b1ed58c49d96085b84fe7b3b80ab",
+    "validation.json": "35ceebabb6236d590b8a97ad646f63ae49263ee2651f099a4a627d8da01cb66c",
+    "train_reasoning_3407/epochs/epoch_3/completed.json": "c3181777da891f9cf0c15b8d76bd47e9f99440b69279ffe7a4fc7c275829cfaa",
+    "train_reasoning_3407/epochs/epoch_3/order.json": "ff774828c83ab14f9bb019c673a0c24ec9c4e17f8f7ac2b1aa5a7eafed5d1389",
+    "dev_reasoning_3407_epoch_3/completed.json": "bd3a7c366d7232336f7fa80598c6f37dd650eb84b23efcf79c196f0919d61727",
+    "dev_reasoning_3407_epoch_3/signature.json": "de314a3b16b633e2cb191f0c554175e37600b667d651f01968cd3c8fcb8d5a1a",
+    "dev_reasoning_3407_epoch_3/summary.json": "9e981707b0fca6e64d80c6d48169af3281baee4a40434d29d3f43750dc3d503e",
+    "dev_reasoning_3407_epoch_3/rows.jsonl": "8e082f39d32bbe05986890ce0e592d644834a3bd29188885f5cf9fed1e43e6bb",
+    "train_reasoning_3408/epochs/epoch_3/completed.json": "02a3fc3620d7ac06fedfe9ce77318cf06162282931cd2b219d5a39172a7027c7",
+    "train_reasoning_3408/epochs/epoch_3/order.json": "5c7f19e39cc8f9f606532b9b31938a0ef003efe0e627f9210eedb955df8649ee",
+    "dev_reasoning_3408_epoch_3/completed.json": "83be3c60095d0b9e7683bccc284776c0d91e789c2e7c6c9f8de60c5ad061cab5",
+    "dev_reasoning_3408_epoch_3/signature.json": "44fc5003005bf75357073bf7edc3a8d4987f168a2961e6cd60e05464bcd98442",
+    "dev_reasoning_3408_epoch_3/summary.json": "7bd3fa32ef3ceb696f28f3bc098bfcc099e5366ca4eded141973f68b9ae91c95",
+    "dev_reasoning_3408_epoch_3/rows.jsonl": "edaa342be58b66f7f21933e91f83626f718a17476275f46cc0c1069f654c70c3"
+  },
+  "expected_counts": {
+    "Relation": 2912,
+    "No_Relation": 3088
+  },
+  "expected_parent_epoch": 3,
+  "expected_parent_mean_f1": 0.688715651077277
+}

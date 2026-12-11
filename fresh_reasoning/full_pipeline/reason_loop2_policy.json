@@ -1,0 +1,117 @@
+{
+  "protocol": "reasoning-loop-part2-v1",
+  "experiment": "loop2",
+  "approved": "Owner approval 2026-11-15 (restart from the original model, union of traces, continue arm) and 2026-11-16 (teacher = GRPO checkpoint with the best Dev F1, class-balanced GRPO reward, old rubric)",
+  "seed": 3407,
+  "arms": {
+    "think": "reasoning (1-3 sentences) then decision"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "smoke_required": false,
+  "distillation": {
+    "teacher": "GRPO 1 rerun checkpoint with the highest Dev F1 (earliest on ties), not the last update",
+    "prompts": "all frozen Train pairs, both document halves",
+    "samples": 8,
+    "trace_rule": "Teacher's first valid gold-correct sample; otherwise the pair's part-1 trace (stage 0 for half A, SFT 1 probe for half B)",
+    "stopping_rule": "Recorded: the loop continues only if newly solved pairs exceed lost pairs"
+  },
+  "sft2": {
+    "start": "original model, new adapter",
+    "pairs": "all frozen Train pairs",
+    "epochs": 1,
+    "learning_rate": 2e-05
+  },
+  "phases": {
+    "r_continue": {
+      "part": null,
+      "prompts_per_update": 4,
+      "grpo": false,
+      "beta": null,
+      "parent": "teacher",
+      "arm": "think",
+      "traces": "union1",
+      "learning_rate": 2e-05
+    },
+    "r_grpo_bal": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": true,
+      "beta": 1e-09,
+      "parent": "sft",
+      "arm": "think",
+      "traces": null,
+      "reward": "class_balanced",
+      "scale_rewards": "batch",
+      "smoke_required": false,
+      "checkpoint_steps": [
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        171,
+        200,
+        300,
+        342,
+        400,
+        500,
+        513,
+        600,
+        682
+      ],
+      "behaviour": {
+        "window_updates": 20,
+        "max_invalid_fraction": 0.2,
+        "predicted_relation_share": [
+          0.05,
+          0.8
+        ],
+        "on_violation": "stop_cleanly"
+      }
+    }
+  },
+  "continuation_learning_rate": 5e-06,
+  "checkpoint_interval": 1000,
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.2,
+    "predicted_relation_share": [
+      0.05,
+      0.8
+    ],
+    "on_violation": "stop_cleanly"
+  },
+  "final": {
+    "splits": [
+      "test",
+      "bc8"
+    ],
+    "rule": "Final model = highest Dev F1 among SFT 2 (restart), the continue arm and the scored GRPO 2 checkpoints; first in that order on ties. Test and BC8 are evaluated once, after this freeze, and are used for no choice."
+  },
+  "references": {
+    "direct_A_test": 0.7923,
+    "direct_A_bc8": 0.7433,
+    "direct_B_test": 0.7974,
+    "direct_B_bc8": 0.747,
+    "direct_vote_test": 0.8043,
+    "direct_vote_bc8": 0.7522,
+    "sft1_think_dev": 0.375,
+    "sft1_label_first_dev": 0.7308,
+    "direct_sft_on_A_dev": 0.778
+  },
+  "not_included": "Signal probe before GRPO 2 (part 1 measured about 80% mixed groups; GRPO 2 logs its own share), smoke jobs, further cycles",
+  "rubric": "Unchanged SYSTEM text of fresh_reasoning/targets.py; three known conflicts with the official guideline are a stated limitation",
+  "test_inference": true
+}

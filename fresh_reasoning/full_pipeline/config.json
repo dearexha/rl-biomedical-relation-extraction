@@ -1,0 +1,32 @@
+{
+  "model_id": "Qwen/Qwen3-4B",
+  "enable_thinking": false,
+  "seeds": [
+    3407,
+    3408
+  ],
+  "scope": "released-biored-binary-gold-entities",
+  "segmentation": "punctuation-whitespace-v1",
+  "max_length": 4096,
+  "max_new_tokens": 256,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "gradient_accumulation": 4,
+  "epochs": 5,
+  "hashes": {
+    "train": "472cf3a38aa1732c08918e561a86a28d331b80ecddc7f77b3de02cc705181b81",
+    "dev": "eea080a73e801baf990bdc2b0800759a86408b27a5d0d1bdbf0a9342391c5b9f",
+    "test": "cdb51c91cce5d849d863c550f7a7e253e04aad72b5a1757f1b6979a4b7b3399c",
+    "bc8": "64e8fa95b0094f3e3c749a6bb63f5b429842af6f52d6ac62cb2db1dad9187715"
+  },
+  "protocol": "full-official-train-direct-v1",
+  "sampling": "All eligible official Train pairs; no exclusions, cap or rebalancing",
+  "negative_ratio": null,
+  "loss_weights": {
+    "answer": 1.0,
+    "evidence": 0.0,
+    "explanation": 0.0
+  }
+}

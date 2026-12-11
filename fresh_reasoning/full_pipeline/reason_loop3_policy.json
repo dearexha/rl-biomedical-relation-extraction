@@ -1,0 +1,116 @@
+{
+  "protocol": "reasoning-loop-half-a-v1",
+  "experiment": "loop3",
+  "approved": "Owner approval 2026-11-22: second round of the loop with SFT 2 on half A only, so that half B stays held out for GRPO 2 and SFT 2 differs from SFT 1 only in its explanations; two seeds (3407 now, 3408 after pass 1 of its GRPO run in the plateau run); teacher = best Dev checkpoint among updates 171/342/513/682 of the seed's first GRPO run; signal probe before GRPO 2; matched SFT control for GRPO 2; fixed 682 GRPO updates with 8 samples per forward pass; no continue arm; old part 2 kept as reported",
+  "question": "Does a second round of the loop, with SFT 2 trained from the original model on the teacher's explanations of half A only, improve over the first round, and does GRPO 2 on the still held-out half B beat a matched SFT control?",
+  "seed": 3407,
+  "seeds": [3407, 3408],
+  "arms": {
+    "think": "reasoning (1-3 sentences) then decision"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "smoke_required": false,
+  "teacher": {
+    "rule": "Highest Dev F1 among the checkpoints at updates 171, 342, 513 and 682 of the seed's first GRPO run (earliest on ties); the same grid for both seeds",
+    "points": [171, 342, 513, 682],
+    "first_grpo_run": {
+      "3407": "GRPO 1 rerun (class-balanced reward, 8 x 16 samples per update, 1 sample per forward pass)",
+      "3408": "Pass 1 of p_grpo 3408 in the plateau run (same settings, 8 samples per forward pass)"
+    }
+  },
+  "distillation": {
+    "part": "A",
+    "samples": 8,
+    "stream": 10,
+    "pair_seeds": true,
+    "trace_rule": "Teacher's first valid gold-correct sample; otherwise the pair's stage-0 explanation (sampled, hinted or placeholder), so no pair is lost",
+    "reuse_3407": "The teacher samples of half A drawn in loop part 2 (same teacher checkpoint, same stream and seeds) are imported, not drawn again"
+  },
+  "sft2": {
+    "start": "original model, new adapter",
+    "part": "A",
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "same_as_sft1": "Pairs, order, epochs, learning rate, LoRA settings, loss weights and seed; only the explanations differ"
+  },
+  "probe": {
+    "min_mixed_group_fraction": 0.05,
+    "gate_part": "B"
+  },
+  "phases": {
+    "l_grpo": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": true,
+      "beta": 1e-09,
+      "parent": "sft",
+      "arm": "think",
+      "traces": null,
+      "reward": "class_balanced",
+      "scale_rewards": "batch",
+      "smoke_required": false,
+      "micro_batch": 8,
+      "checkpoint_steps": [171, 342, 513, 682],
+      "behaviour": {
+        "window_updates": 20,
+        "max_invalid_fraction": 0.2,
+        "predicted_relation_share": [0.05, 0.8],
+        "on_violation": "stop_cleanly"
+      }
+    },
+    "l_control": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": false,
+      "beta": null,
+      "parent": "sft",
+      "arm": "think",
+      "traces": "sft2_B",
+      "smoke_required": false,
+      "checkpoint_steps": [171, 342, 513, 682]
+    }
+  },
+  "continuation_learning_rate": 5e-06,
+  "checkpoint_interval": 1000,
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.2,
+    "predicted_relation_share": [0.05, 0.8],
+    "on_violation": "stop_cleanly"
+  },
+  "final": {
+    "splits": ["test", "bc8"],
+    "models": "SFT 2; the final model of GRPO 2 and of its control, each the scored checkpoint (171/342/513/682) with the highest Dev F1, earliest on ties",
+    "rule": "Fixed by the freeze receipt from Dev before any Test or BC8 inference. Each model is evaluated once per split; the results choose nothing.",
+    "registered": "2026-11-22, before the run was submitted"
+  },
+  "comparisons": {
+    "explanations": "SFT 2 against SFT 1 of the same seed: same pairs, order, epoch and settings; only the explanations differ",
+    "data": "SFT 2 (half A) against SFT 2 of loop part 2 (all pairs, seed 3407 only): the effect of adding half B",
+    "objective": "GRPO 2 against its matched control, at update 682 and as final models",
+    "round": "GRPO 2 at update 682 against GRPO 1 at update 682 of the same seed: same pairs, schedule and settings, another starting model",
+    "loop_against_continuation": "GRPO 2 at update 682 against GRPO 1 at update 1364 in the plateau run, when that checkpoint is scored"
+  },
+  "gpu_jobs": 4,
+  "priority": -20,
+  "references": {
+    "sft1_think_dev_3407": 0.375,
+    "grpo_rerun_682_dev": 0.5443,
+    "sft2_all_pairs_dev": 0.5342,
+    "grpo2_all_pairs_682_dev": 0.5938,
+    "direct_sft_on_A_dev": 0.778
+  },
+  "rubric": "Unchanged SYSTEM text of fresh_reasoning/targets.py",
+  "test_inference": true
+}

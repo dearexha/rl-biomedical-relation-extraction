@@ -1,0 +1,159 @@
+{
+  "protocol": "grpo-plateau-v1",
+  "experiment": "plateau",
+  "approved": "Owner approval 2026-11-21: GRPO on half B continued until a registered plateau rule or a cap, against a matched SFT control under the same rule; two seeds; seed 3407 resumes the GRPO rerun at update 682, seed 3408 trains a fresh SFT 1; optional arm continuing GRPO 2; 8 samples per forward pass; cap 8 passes; standalone (no distillation round); Test and BC8 once per frozen final model",
+  "question": "How far does GRPO get when it is not stopped by a fixed budget, and does further supervised training from the same parent get as far? Which model is the best explanation-first model?",
+  "seed": 3407,
+  "seeds": [3407, 3408],
+  "arms": {
+    "think": "reasoning (1-3 sentences) then decision"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "smoke_required": false,
+  "sft1": {
+    "part": "A",
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "seed_3407": "imported: the SFT 1 reasoning-first model of loop part 1 (parent of the GRPO rerun)",
+    "seed_3408": "trained here on the same stage-0 traces of half A, new seed"
+  },
+  "passes": {
+    "cap": 8,
+    "updates_per_pass": 682,
+    "points_per_pass": [171, 342, 513, 682],
+    "first_pass": "the registered half-B schedule of the seed (identical to the GRPO rerun for seed 3407)",
+    "later_passes": "the same pairs reshuffled with a seed derived from the training seed and the pass number",
+    "optional_arm": "The optional arm stops after pass 4 at the latest (three passes beyond its resume point), so that it cannot delay the run"
+  },
+  "plateau": {
+    "metric": "Dev Relation F1 of the scored checkpoints",
+    "window": 3,
+    "min_gain": 0.01,
+    "first_decision_pass": 2,
+    "rule": "At the end of each pass from the second on: smoothed score = mean Dev F1 of the last three scored checkpoints of the pass. The arm has reached its plateau and stops if this is less than 0.01 (one F1 point) above the smoothed score at the end of the previous pass; a fall counts. If the last pass of the cap ends without this, the arm stops and is reported as not having reached a plateau.",
+    "final_model": "Scored checkpoint with the highest Dev F1 up to the stop, earliest on ties; for a resumed arm only checkpoints from the resume point on",
+    "applied": "separately to every arm and seed",
+    "nature": "A practical threshold, not a significance test"
+  },
+  "phases": {
+    "p_grpo": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": true,
+      "beta": 1e-09,
+      "parent": "sft",
+      "arm": "think",
+      "traces": null,
+      "reward": "class_balanced",
+      "scale_rewards": "batch",
+      "smoke_required": false,
+      "multi_pass": true,
+      "micro_batch": 8,
+      "seeds": [3407, 3408],
+      "resume": {"3407": {"source": "grpo_rerun", "kind": "r_grpo_bal", "step": 682}},
+      "behaviour": {
+        "window_updates": 20,
+        "max_invalid_fraction": 0.2,
+        "predicted_relation_share": [0.05, 0.8],
+        "on_violation": "stop_cleanly"
+      }
+    },
+    "p_control": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": false,
+      "beta": null,
+      "parent": "sft",
+      "arm": "think",
+      "traces": "sft1_B_{seed}",
+      "smoke_required": false,
+      "multi_pass": true,
+      "seeds": [3407, 3408]
+    },
+    "p_grpo2": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": true,
+      "beta": 1e-09,
+      "parent": "sft2",
+      "arm": "think",
+      "traces": null,
+      "reward": "class_balanced",
+      "scale_rewards": "batch",
+      "smoke_required": false,
+      "multi_pass": true,
+      "micro_batch": 8,
+      "seeds": [3407],
+      "optional": true,
+      "cap": 4,
+      "resume": {"3407": {"source": "part2", "kind": "r_grpo_bal", "step": 682}},
+      "behaviour": {
+        "window_updates": 20,
+        "max_invalid_fraction": 0.2,
+        "predicted_relation_share": [0.05, 0.8],
+        "on_violation": "stop_cleanly"
+      }
+    }
+  },
+  "unchanged_from_grpo_rerun": "Class-balanced reward 0.5/share, advantages scaled over the whole update, learning rate 5e-6 constant, KL coefficient 1e-9 against the SFT parent, 16 prompts x 8 samples per update, temperature 1, behaviour stop, importance-sampling correction",
+  "changed_from_grpo_rerun": [
+    "Further passes over half B, each a new shuffle",
+    "8 samples per forward pass with 16 accumulation steps instead of 1 with 128: the same gradient (TRL 0.28.0 GRPO loss is the mean over samples of each sample's token mean, divided by the accumulation steps), different rounding",
+    "Checkpoints every 171 updates of a pass (the matched points of the rerun), full resumable state only at the end of a pass"
+  ],
+  "control": {
+    "targets": "Seed 3407: the SFT-1 probe traces of half B from loop part 1 (as the original control). Seed 3408: the same procedure with this run's SFT 1 (8 samples, 4 hinted, placeholder otherwise).",
+    "micro_batch": "1 target per forward pass, 16 per update, as before"
+  },
+  "continuation_learning_rate": 5e-06,
+  "checkpoint_interval": 1000,
+  "probe": {
+    "min_mixed_group_fraction": 0.05,
+    "gate_part": "B",
+    "seed_3407": "imported from loop part 1"
+  },
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.2,
+    "predicted_relation_share": [0.05, 0.8],
+    "on_violation": "stop_cleanly"
+  },
+  "gpu_jobs": 8,
+  "pass_time_rule": "Recorded, not enforced by code: if one GRPO pass takes more than 16 hours on the available GPU, the owner stops the run after pass 3.",
+  "final": {
+    "splits": ["test", "bc8"],
+    "models": "The final model of p_grpo and of p_control for each seed (four models), frozen as soon as these arms have stopped. The final model of the optional arm p_grpo2 only if its Dev F1 is strictly above every one of them; it is frozen separately afterwards.",
+    "rule": "Fixed by the freeze receipt from Dev before any Test or BC8 inference. Each model is evaluated once per split; the results choose nothing.",
+    "registered": "2026-11-21, before the run was submitted"
+  },
+  "comparisons": {
+    "main": "Final GRPO model against final control model of the same seed: Dev paired document bootstrap; Test and BC8",
+    "equal_budget": "GRPO against control at the end of every pass both arms reached",
+    "loop_against_continuation": "GRPO at update 1364 against GRPO 2 of the loop (Dev 0.5938), which had the same number of GRPO updates plus a distillation and restart",
+    "best_explanation_model": "Highest Dev F1 among all final models"
+  },
+  "references": {
+    "sft1_think_dev_3407": 0.375,
+    "grpo_rerun_682_dev": 0.5443,
+    "control_682_dev": 0.3949,
+    "sft2_dev": 0.5342,
+    "grpo2_682_dev": 0.5938,
+    "grpo2_test": 0.6049,
+    "grpo2_bc8": 0.6236,
+    "direct_A_test": 0.7923,
+    "direct_vote_test": 0.8043
+  },
+  "rubric": "Unchanged SYSTEM text of fresh_reasoning/targets.py",
+  "test_inference": true
+}

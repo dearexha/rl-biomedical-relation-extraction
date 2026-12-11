@@ -1,0 +1,140 @@
+{
+  "protocol": "reasoning-loop-round-n-v1",
+  "experiment": "loopn",
+  "approved": "Owner decision 2026-11-24: continue the loop for further rounds (round 3, 4, 5), each round exactly as loop 3 one round later, to see how the scores develop with the number of rounds; stop when GRPO at update 682 gains less than one F1 point on Dev over the previous round, at most 5 rounds; Test and BC8 once for the final models of every round; two seeds, one run per seed and round",
+  "question": "How do the scores develop when the loop runs for more rounds: does SFT on the new explanations and GRPO on half B still improve from round to round, does GRPO still beat a matched SFT control, and how do k rounds compare with the same number of plain GRPO updates?",
+  "seed": 3407,
+  "seeds": [
+    3407,
+    3408
+  ],
+  "arms": {
+    "think": "reasoning (1-3 sentences) then decision"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "smoke_required": false,
+  "teacher": {
+    "rule": "Highest Dev F1 among the checkpoints at updates 171, 342, 513 and 682 of the seed's first GRPO run (earliest on ties); the same grid for both seeds",
+    "points": [
+      171,
+      342,
+      513,
+      682
+    ],
+    "first_grpo_run": "GRPO of the previous round of the same seed (GRPO 2 of loop 3 for round 3)"
+  },
+  "distillation": {
+    "part": "A",
+    "samples": 8,
+    "stream": 10,
+    "pair_seeds": true,
+    "trace_rule": "Teacher's first valid gold-correct sample; otherwise the explanation the pair had in the previous round, so no pair is lost"
+  },
+  "probe": {
+    "min_mixed_group_fraction": 0.05,
+    "gate_part": "B"
+  },
+  "phases": {
+    "l_grpo": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": true,
+      "beta": 1e-09,
+      "parent": "sft",
+      "arm": "think",
+      "traces": null,
+      "reward": "class_balanced",
+      "scale_rewards": "batch",
+      "smoke_required": false,
+      "micro_batch": 8,
+      "checkpoint_steps": [
+        171,
+        342,
+        513,
+        682
+      ],
+      "behaviour": {
+        "window_updates": 20,
+        "max_invalid_fraction": 0.2,
+        "predicted_relation_share": [
+          0.05,
+          0.8
+        ],
+        "on_violation": "stop_cleanly"
+      }
+    },
+    "l_control": {
+      "part": "B",
+      "prompts_per_update": 16,
+      "grpo": false,
+      "beta": null,
+      "parent": "sft",
+      "arm": "think",
+      "traces": "sftn_B",
+      "smoke_required": false,
+      "checkpoint_steps": [
+        171,
+        342,
+        513,
+        682
+      ]
+    }
+  },
+  "continuation_learning_rate": 5e-06,
+  "checkpoint_interval": 1000,
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.2,
+    "predicted_relation_share": [
+      0.05,
+      0.8
+    ],
+    "on_violation": "stop_cleanly"
+  },
+  "final": {
+    "splits": [
+      "test",
+      "bc8"
+    ],
+    "models": "The SFT model of the round; the final model of its GRPO and of its control, each the scored checkpoint (171/342/513/682) with the highest Dev F1, earliest on ties",
+    "rule": "Fixed by the freeze receipt from Dev before any Test or BC8 inference. Each model is evaluated once per split; the results choose nothing.",
+    "registered": "2026-11-24, before any further round was submitted"
+  },
+  "comparisons": {
+    "explanations": "SFT k against SFT k-1 of the same seed: same pairs, order, epoch and settings; only the explanations differ",
+    "objective": "GRPO k against its matched control, at update 682 and as final models",
+    "round": "GRPO k at update 682 against GRPO k-1 at update 682 of the same seed; the registered stopping rule uses this difference",
+    "loop_against_continuation": "GRPO k at update 682 against GRPO 1 continued to k x 682 updates in the plateau run, when that checkpoint is scored"
+  },
+  "gpu_jobs": 4,
+  "priority": -20,
+  "references": {
+    "direct_sft_on_A_dev": 0.778
+  },
+  "rubric": "Unchanged SYSTEM text of fresh_reasoning/targets.py",
+  "test_inference": true,
+  "rounds": {
+    "first": 3,
+    "cap": 5,
+    "min_gain": 0.01,
+    "rule": "After the report of round k: another round may be submitted only if the Dev F1 of GRPO k at update 682 is at least 0.01 (one F1 point) above that of GRPO k-1 at update 682, and k is below 5. A missing score (behaviour stop) ends the loop."
+  },
+  "sft": {
+    "start": "original model, new adapter",
+    "part": "A",
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "same_as_previous": "Pairs, order, epochs, learning rate, LoRA settings, loss weights and seed as every earlier SFT of the seed; only the explanations differ"
+  }
+}

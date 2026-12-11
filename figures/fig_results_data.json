@@ -1,0 +1,2503 @@
+{
+ "long": {
+  "3407": {
+   "sft1": {
+    "f1": 37.50282741461208,
+    "precision": 25.437250690395828,
+    "recall": 71.34251290877796,
+    "TP": 829,
+    "FP": 2430,
+    "FN": 333,
+    "invalid": 0,
+    "source": "reason_loop3_3407_report.tar.gz:sft2_vs_sft1.json (left)"
+   },
+   "direct": {
+    "f1": 77.12082262210797,
+    "precision": 76.79180887372013,
+    "recall": 77.4526678141136,
+    "TP": 900,
+    "FP": 272,
+    "FN": 262,
+    "invalid": 0,
+    "source": "split_report.tar.gz:dev_direct_3407_epoch_1/summary.json"
+   },
+   "grpo": {
+    "171": {
+     "f1": 46.68567355666429,
+     "precision": 39.84184914841849,
+     "recall": 56.36833046471601,
+     "TP": 655,
+     "FP": 989,
+     "FN": 507,
+     "invalid": 0,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_171/summary.json"
+    },
+    "342": {
+     "f1": 49.31353320257775,
+     "precision": 36.56003323639385,
+     "recall": 75.7314974182444,
+     "TP": 880,
+     "FP": 1527,
+     "FN": 282,
+     "invalid": 0,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_342/summary.json"
+    },
+    "513": {
+     "f1": 52.049316894368545,
+     "precision": 42.46873300706906,
+     "recall": 67.21170395869191,
+     "TP": 781,
+     "FP": 1058,
+     "FN": 381,
+     "invalid": 0,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_513/summary.json"
+    },
+    "682": {
+     "f1": 54.42997777072086,
+     "precision": 43.130347257171614,
+     "recall": 73.75215146299485,
+     "TP": 857,
+     "FP": 1130,
+     "FN": 305,
+     "invalid": 1,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407/summary.json"
+    },
+    "853": {
+     "f1": 55.06634499396864,
+     "precision": 42.38625812441968,
+     "recall": 78.57142857142857,
+     "TP": 913,
+     "FP": 1241,
+     "FN": 249,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_853/summary.json"
+    },
+    "1024": {
+     "f1": 60.069686411149824,
+     "precision": 50.468384074941454,
+     "recall": 74.18244406196214,
+     "TP": 862,
+     "FP": 846,
+     "FN": 300,
+     "invalid": 1,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1024/summary.json"
+    },
+    "1195": {
+     "f1": 59.02150202555313,
+     "precision": 46.262823644357596,
+     "recall": 81.49741824440619,
+     "TP": 947,
+     "FP": 1100,
+     "FN": 215,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1195/summary.json"
+    },
+    "1364": {
+     "f1": 58.44311377245509,
+     "precision": 44.81175390266299,
+     "recall": 83.99311531841653,
+     "TP": 976,
+     "FP": 1202,
+     "FN": 186,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1364/summary.json"
+    },
+    "1535": {
+     "f1": 60.91081593927894,
+     "precision": 48.15,
+     "recall": 82.87435456110155,
+     "TP": 963,
+     "FP": 1037,
+     "FN": 199,
+     "invalid": 7,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1535/summary.json"
+    },
+    "1706": {
+     "f1": 63.89954656435298,
+     "precision": 53.72434017595308,
+     "recall": 78.82960413080895,
+     "TP": 916,
+     "FP": 789,
+     "FN": 246,
+     "invalid": 25,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1706/summary.json"
+    },
+    "1877": {
+     "f1": 63.127035830618894,
+     "precision": 50.786163522012586,
+     "recall": 83.39070567986231,
+     "TP": 969,
+     "FP": 939,
+     "FN": 193,
+     "invalid": 13,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1877/summary.json"
+    },
+    "2046": {
+     "f1": 65.34932956951306,
+     "precision": 55.38277511961722,
+     "recall": 79.69018932874354,
+     "TP": 926,
+     "FP": 746,
+     "FN": 236,
+     "invalid": 13,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2046/summary.json"
+    },
+    "2217": {
+     "f1": 65.76637407157327,
+     "precision": 54.11111111111111,
+     "recall": 83.8209982788296,
+     "TP": 974,
+     "FP": 826,
+     "FN": 188,
+     "invalid": 15,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2217/summary.json"
+    },
+    "2388": {
+     "f1": 64.40456769983686,
+     "precision": 51.86547556489754,
+     "recall": 84.93975903614458,
+     "TP": 987,
+     "FP": 916,
+     "FN": 175,
+     "invalid": 12,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2388/summary.json"
+    },
+    "2559": {
+     "f1": 66.66666666666666,
+     "precision": 57.257566399011736,
+     "recall": 79.77624784853701,
+     "TP": 927,
+     "FP": 692,
+     "FN": 235,
+     "invalid": 19,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2559/summary.json"
+    },
+    "2728": {
+     "f1": 67.60057471264368,
+     "precision": 58.01479654747226,
+     "recall": 80.98106712564544,
+     "TP": 941,
+     "FP": 681,
+     "FN": 221,
+     "invalid": 19,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2728/summary.json"
+    },
+    "2899": {
+     "f1": 67.42775597574028,
+     "precision": 57.586837294332724,
+     "recall": 81.32530120481928,
+     "TP": 945,
+     "FP": 696,
+     "FN": 217,
+     "invalid": 10,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2899/summary.json"
+    },
+    "3070": {
+     "f1": 66.61996497373029,
+     "precision": 56.1724748966332,
+     "recall": 81.84165232358004,
+     "TP": 951,
+     "FP": 742,
+     "FN": 211,
+     "invalid": 3,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_3070/summary.json"
+    },
+    "3241": {
+     "f1": 67.5955698463737,
+     "precision": 57.78863775198534,
+     "recall": 81.41135972461274,
+     "TP": 946,
+     "FP": 691,
+     "FN": 216,
+     "invalid": 15,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_3241/summary.json"
+    },
+    "3410": {
+     "f1": 68.41339155749637,
+     "precision": 59.2686002522068,
+     "recall": 80.89500860585198,
+     "TP": 940,
+     "FP": 646,
+     "FN": 222,
+     "invalid": 4,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_3410/summary.json"
+    }
+   },
+   "control": {
+    "171": {
+     "f1": 39.267767408470924,
+     "precision": 33.68226600985222,
+     "recall": 47.07401032702238,
+     "TP": 547,
+     "FP": 1077,
+     "FN": 615,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_171/summary.json"
+    },
+    "342": {
+     "f1": 39.619187110948374,
+     "precision": 34.480560866794136,
+     "recall": 46.55765920826162,
+     "TP": 541,
+     "FP": 1028,
+     "FN": 621,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_342/summary.json"
+    },
+    "513": {
+     "f1": 40.0,
+     "precision": 34.452736318407965,
+     "recall": 47.67641996557659,
+     "TP": 554,
+     "FP": 1054,
+     "FN": 608,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_513/summary.json"
+    },
+    "682": {
+     "f1": 40.11379800853485,
+     "precision": 34.18181818181818,
+     "recall": 48.53700516351119,
+     "TP": 564,
+     "FP": 1086,
+     "FN": 598,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_682/summary.json"
+    },
+    "853": {
+     "f1": 39.626865671641795,
+     "precision": 34.980237154150196,
+     "recall": 45.69707401032702,
+     "TP": 531,
+     "FP": 987,
+     "FN": 631,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_853/summary.json"
+    },
+    "1024": {
+     "f1": 41.28938790293372,
+     "precision": 35.647279549718576,
+     "recall": 49.05335628227194,
+     "TP": 570,
+     "FP": 1029,
+     "FN": 592,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_1024/summary.json"
+    },
+    "1195": {
+     "f1": 40.940830576993754,
+     "precision": 35.72803078896729,
+     "recall": 47.93459552495697,
+     "TP": 557,
+     "FP": 1002,
+     "FN": 605,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_1195/summary.json"
+    },
+    "1364": {
+     "f1": 41.17221418234443,
+     "precision": 35.51810237203495,
+     "recall": 48.96729776247849,
+     "TP": 569,
+     "FP": 1033,
+     "FN": 593,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_1364/summary.json"
+    },
+    "1535": {
+     "f1": 41.165887009715725,
+     "precision": 35.374149659863946,
+     "recall": 49.225473321858864,
+     "TP": 572,
+     "FP": 1045,
+     "FN": 590,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_1535/summary.json"
+    },
+    "1706": {
+     "f1": 40.96296296296296,
+     "precision": 35.955786736020805,
+     "recall": 47.59036144578313,
+     "TP": 553,
+     "FP": 985,
+     "FN": 609,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_1706/summary.json"
+    },
+    "1877": {
+     "f1": 42.32424677187948,
+     "precision": 36.28536285362854,
+     "recall": 50.77452667814114,
+     "TP": 590,
+     "FP": 1036,
+     "FN": 572,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_1877/summary.json"
+    },
+    "2046": {
+     "f1": 43.125469571750564,
+     "precision": 38.266666666666666,
+     "recall": 49.39759036144578,
+     "TP": 574,
+     "FP": 926,
+     "FN": 588,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_2046/summary.json"
+    },
+    "2217": {
+     "f1": 42.65887509130752,
+     "precision": 37.055837563451774,
+     "recall": 50.25817555938038,
+     "TP": 584,
+     "FP": 992,
+     "FN": 578,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_2217/summary.json"
+    },
+    "2388": {
+     "f1": 43.9521800281294,
+     "precision": 37.15814506539834,
+     "recall": 53.78657487091222,
+     "TP": 625,
+     "FP": 1057,
+     "FN": 537,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_2388/summary.json"
+    },
+    "2559": {
+     "f1": 43.417085427135675,
+     "precision": 35.54580362040593,
+     "recall": 55.76592082616179,
+     "TP": 648,
+     "FP": 1175,
+     "FN": 514,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_2559/summary.json"
+    },
+    "2728": {
+     "f1": 43.619653587840226,
+     "precision": 37.0125974805039,
+     "recall": 53.098106712564544,
+     "TP": 617,
+     "FP": 1050,
+     "FN": 545,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_2728/summary.json"
+    },
+    "2899": {
+     "f1": 43.62017804154303,
+     "precision": 38.33116036505867,
+     "recall": 50.602409638554214,
+     "TP": 588,
+     "FP": 946,
+     "FN": 574,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_2899/summary.json"
+    },
+    "3070": {
+     "f1": 43.41637010676156,
+     "precision": 40.1609363569861,
+     "recall": 47.246127366609294,
+     "TP": 549,
+     "FP": 818,
+     "FN": 613,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_3070/summary.json"
+    },
+    "3241": {
+     "f1": 44.60127028934369,
+     "precision": 37.79904306220095,
+     "recall": 54.38898450946644,
+     "TP": 632,
+     "FP": 1040,
+     "FN": 530,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_3241/summary.json"
+    },
+    "3410": {
+     "f1": 43.97568823739721,
+     "precision": 37.61467889908257,
+     "recall": 52.92598967297762,
+     "TP": 615,
+     "FP": 1020,
+     "FN": 547,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_3410/summary.json"
+    }
+   },
+   "rounds": {
+    "1": {
+     "f1": 54.42997777072086,
+     "precision": 43.130347257171614,
+     "recall": 73.75215146299485,
+     "TP": 857,
+     "FP": 1130,
+     "FN": 305,
+     "invalid": 1,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407/summary.json"
+    },
+    "2": {
+     "f1": 57.40683708038189,
+     "precision": 44.700239808153476,
+     "recall": 80.20654044750431,
+     "TP": 932,
+     "FP": 1153,
+     "FN": 230,
+     "invalid": 2,
+     "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407/summary.json"
+    },
+    "3": {
+     "f1": 62.13271706833938,
+     "precision": 50.40171397964649,
+     "recall": 80.98106712564544,
+     "TP": 941,
+     "FP": 926,
+     "FN": 221,
+     "invalid": 3,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407/summary.json"
+    }
+   }
+  },
+  "3408": {
+   "sft1": {
+    "f1": 39.756838905775076,
+    "precision": 30.73308270676692,
+    "recall": 56.28227194492255,
+    "TP": 654,
+    "FP": 1474,
+    "FN": 508,
+    "invalid": 0,
+    "source": "reason_loop3_3408_report.tar.gz:sft2_vs_sft1.json (left)"
+   },
+   "direct": {
+    "f1": 78.00562927221551,
+    "precision": 73.20754716981132,
+    "recall": 83.47676419965576,
+    "TP": 970,
+    "FP": 355,
+    "FN": 192,
+    "invalid": 0,
+    "source": "split_report.tar.gz:dev_direct_3408_epoch_1/summary.json"
+   },
+   "grpo": {
+    "171": {
+     "f1": 46.68989547038328,
+     "precision": 42.43490499648135,
+     "recall": 51.893287435456116,
+     "TP": 603,
+     "FP": 818,
+     "FN": 559,
+     "invalid": 1,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_171/summary.json"
+    },
+    "342": {
+     "f1": 50.814332247557005,
+     "precision": 40.88050314465409,
+     "recall": 67.12564543889845,
+     "TP": 780,
+     "FP": 1128,
+     "FN": 382,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_342/summary.json"
+    },
+    "513": {
+     "f1": 53.216190775023534,
+     "precision": 41.876543209876544,
+     "recall": 72.9776247848537,
+     "TP": 848,
+     "FP": 1177,
+     "FN": 314,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_513/summary.json"
+    },
+    "682": {
+     "f1": 54.475627769571645,
+     "precision": 41.47548358074673,
+     "recall": 79.34595524956971,
+     "TP": 922,
+     "FP": 1301,
+     "FN": 240,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682/summary.json"
+    },
+    "853": {
+     "f1": 56.572164948453604,
+     "precision": 45.21112255406797,
+     "recall": 75.5593803786575,
+     "TP": 878,
+     "FP": 1064,
+     "FN": 284,
+     "invalid": 6,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_853/summary.json"
+    },
+    "1024": {
+     "f1": 56.43653904130238,
+     "precision": 43.4338747099768,
+     "recall": 80.55077452667814,
+     "TP": 936,
+     "FP": 1219,
+     "FN": 226,
+     "invalid": 12,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1024/summary.json"
+    },
+    "1195": {
+     "f1": 59.31484502446982,
+     "precision": 47.76668418286915,
+     "recall": 78.22719449225474,
+     "TP": 909,
+     "FP": 994,
+     "FN": 253,
+     "invalid": 8,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1195/summary.json"
+    },
+    "1364": {
+     "f1": 61.369863013698634,
+     "precision": 50.96700796359499,
+     "recall": 77.10843373493977,
+     "TP": 896,
+     "FP": 862,
+     "FN": 266,
+     "invalid": 4,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1364/summary.json"
+    },
+    "1535": {
+     "f1": 60.544,
+     "precision": 48.19154355578197,
+     "recall": 81.41135972461274,
+     "TP": 946,
+     "FP": 1017,
+     "FN": 216,
+     "invalid": 8,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1535/summary.json"
+    },
+    "1706": {
+     "f1": 64.00846859562456,
+     "precision": 54.24641148325359,
+     "recall": 78.0550774526678,
+     "TP": 907,
+     "FP": 765,
+     "FN": 255,
+     "invalid": 24,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1706/summary.json"
+    },
+    "1877": {
+     "f1": 61.75908221797323,
+     "precision": 49.03846153846153,
+     "recall": 83.39070567986231,
+     "TP": 969,
+     "FP": 1007,
+     "FN": 193,
+     "invalid": 8,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1877/summary.json"
+    },
+    "2046": {
+     "f1": 65.12605042016807,
+     "precision": 54.89964580873672,
+     "recall": 80.03442340791739,
+     "TP": 930,
+     "FP": 764,
+     "FN": 232,
+     "invalid": 11,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2046/summary.json"
+    },
+    "2217": {
+     "f1": 63.84820239680427,
+     "precision": 52.06297502714441,
+     "recall": 82.53012048192771,
+     "TP": 959,
+     "FP": 883,
+     "FN": 203,
+     "invalid": 16,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2217/summary.json"
+    },
+    "2388": {
+     "f1": 65.20787746170679,
+     "precision": 56.58227848101266,
+     "recall": 76.93631669535283,
+     "TP": 894,
+     "FP": 686,
+     "FN": 268,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2388/summary.json"
+    },
+    "2559": {
+     "f1": 65.57264957264958,
+     "precision": 54.39591605218378,
+     "recall": 82.53012048192771,
+     "TP": 959,
+     "FP": 804,
+     "FN": 203,
+     "invalid": 11,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2559/summary.json"
+    },
+    "2728": {
+     "f1": 64.60032626427406,
+     "precision": 52.02312138728323,
+     "recall": 85.19793459552496,
+     "TP": 990,
+     "FP": 913,
+     "FN": 172,
+     "invalid": 6,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2728/summary.json"
+    },
+    "2899": {
+     "f1": 66.76228038723558,
+     "precision": 57.22188076213891,
+     "recall": 80.12048192771084,
+     "TP": 931,
+     "FP": 696,
+     "FN": 231,
+     "invalid": 10,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2899/summary.json"
+    },
+    "3070": {
+     "f1": 64.79509519199742,
+     "precision": 51.8327310273619,
+     "recall": 86.40275387263338,
+     "TP": 1004,
+     "FP": 933,
+     "FN": 158,
+     "invalid": 5,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_3070/summary.json"
+    },
+    "3241": {
+     "f1": 65.8176943699732,
+     "precision": 53.89681668496158,
+     "recall": 84.50946643717728,
+     "TP": 982,
+     "FP": 840,
+     "FN": 180,
+     "invalid": 29,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_3241/summary.json"
+    },
+    "3410": {
+     "f1": 64.89151873767258,
+     "precision": 52.5,
+     "recall": 84.93975903614458,
+     "TP": 987,
+     "FP": 893,
+     "FN": 175,
+     "invalid": 22,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_3410/summary.json"
+    }
+   },
+   "control": {
+    "171": {
+     "f1": 38.427239562221324,
+     "precision": 36.321839080459775,
+     "recall": 40.79173838209983,
+     "TP": 474,
+     "FP": 831,
+     "FN": 688,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_171/summary.json"
+    },
+    "342": {
+     "f1": 41.21621621621622,
+     "precision": 36.55126498002663,
+     "recall": 47.246127366609294,
+     "TP": 549,
+     "FP": 953,
+     "FN": 613,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_342/summary.json"
+    },
+    "513": {
+     "f1": 41.73913043478261,
+     "precision": 38.59649122807017,
+     "recall": 45.438898450946645,
+     "TP": 528,
+     "FP": 840,
+     "FN": 634,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_513/summary.json"
+    },
+    "682": {
+     "f1": 42.15761285386381,
+     "precision": 37.94765840220386,
+     "recall": 47.418244406196216,
+     "TP": 551,
+     "FP": 901,
+     "FN": 611,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_682/summary.json"
+    },
+    "853": {
+     "f1": 40.401606425702816,
+     "precision": 37.876506024096386,
+     "recall": 43.28743545611016,
+     "TP": 503,
+     "FP": 825,
+     "FN": 659,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_853/summary.json"
+    },
+    "1024": {
+     "f1": 41.298396558466955,
+     "precision": 37.8494623655914,
+     "recall": 45.438898450946645,
+     "TP": 528,
+     "FP": 867,
+     "FN": 634,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_1024/summary.json"
+    },
+    "1195": {
+     "f1": 42.50543084721217,
+     "precision": 36.6875,
+     "recall": 50.51635111876076,
+     "TP": 587,
+     "FP": 1013,
+     "FN": 575,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_1195/summary.json"
+    },
+    "1364": {
+     "f1": 42.53611556982344,
+     "precision": 39.849624060150376,
+     "recall": 45.61101549053356,
+     "TP": 530,
+     "FP": 800,
+     "FN": 632,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_1364/summary.json"
+    }
+   },
+   "rounds": {
+    "1": {
+     "f1": 54.475627769571645,
+     "precision": 41.47548358074673,
+     "recall": 79.34595524956971,
+     "TP": 922,
+     "FP": 1301,
+     "FN": 240,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682/summary.json"
+    },
+    "2": {
+     "f1": 59.864781807006764,
+     "precision": 46.558317399617586,
+     "recall": 83.8209982788296,
+     "TP": 974,
+     "FP": 1118,
+     "FN": 188,
+     "invalid": 10,
+     "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408/summary.json"
+    },
+    "3": {
+     "f1": 63.106159895150725,
+     "precision": 50.95238095238095,
+     "recall": 82.87435456110155,
+     "TP": 963,
+     "FP": 927,
+     "FN": 199,
+     "invalid": 16,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408/summary.json"
+    }
+   }
+  }
+ },
+ "formats": {
+  "reasoning": {
+   "3407": {
+    "parent": {
+     "f1": 37.50282741461208,
+     "precision": 25.437250690395828,
+     "recall": 71.34251290877796,
+     "TP": 829,
+     "FP": 2430,
+     "FN": 333,
+     "invalid": 0,
+     "source": "reason_loop3_3407_report.tar.gz:sft2_vs_sft1.json (left)"
+    },
+    "grpo": {
+     "171": {
+      "f1": 46.68567355666429,
+      "precision": 39.84184914841849,
+      "recall": 56.36833046471601,
+      "TP": 655,
+      "FP": 989,
+      "FN": 507,
+      "invalid": 0,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 49.31353320257775,
+      "precision": 36.56003323639385,
+      "recall": 75.7314974182444,
+      "TP": 880,
+      "FP": 1527,
+      "FN": 282,
+      "invalid": 0,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 52.049316894368545,
+      "precision": 42.46873300706906,
+      "recall": 67.21170395869191,
+      "TP": 781,
+      "FP": 1058,
+      "FN": 381,
+      "invalid": 0,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 54.42997777072086,
+      "precision": 43.130347257171614,
+      "recall": 73.75215146299485,
+      "TP": 857,
+      "FP": 1130,
+      "FN": 305,
+      "invalid": 1,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 39.267767408470924,
+      "precision": 33.68226600985222,
+      "recall": 47.07401032702238,
+      "TP": 547,
+      "FP": 1077,
+      "FN": 615,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 39.619187110948374,
+      "precision": 34.480560866794136,
+      "recall": 46.55765920826162,
+      "TP": 541,
+      "FP": 1028,
+      "FN": 621,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 40.0,
+      "precision": 34.452736318407965,
+      "recall": 47.67641996557659,
+      "TP": 554,
+      "FP": 1054,
+      "FN": 608,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 40.11379800853485,
+      "precision": 34.18181818181818,
+      "recall": 48.53700516351119,
+      "TP": 564,
+      "FP": 1086,
+      "FN": 598,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_682/summary.json"
+     }
+    }
+   },
+   "3408": {
+    "parent": {
+     "f1": 39.756838905775076,
+     "precision": 30.73308270676692,
+     "recall": 56.28227194492255,
+     "TP": 654,
+     "FP": 1474,
+     "FN": 508,
+     "invalid": 0,
+     "source": "reason_loop3_3408_report.tar.gz:sft2_vs_sft1.json (left)"
+    },
+    "grpo": {
+     "171": {
+      "f1": 46.68989547038328,
+      "precision": 42.43490499648135,
+      "recall": 51.893287435456116,
+      "TP": 603,
+      "FP": 818,
+      "FN": 559,
+      "invalid": 1,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 50.814332247557005,
+      "precision": 40.88050314465409,
+      "recall": 67.12564543889845,
+      "TP": 780,
+      "FP": 1128,
+      "FN": 382,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 53.216190775023534,
+      "precision": 41.876543209876544,
+      "recall": 72.9776247848537,
+      "TP": 848,
+      "FP": 1177,
+      "FN": 314,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 54.475627769571645,
+      "precision": 41.47548358074673,
+      "recall": 79.34595524956971,
+      "TP": 922,
+      "FP": 1301,
+      "FN": 240,
+      "invalid": 2,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 38.427239562221324,
+      "precision": 36.321839080459775,
+      "recall": 40.79173838209983,
+      "TP": 474,
+      "FP": 831,
+      "FN": 688,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 41.21621621621622,
+      "precision": 36.55126498002663,
+      "recall": 47.246127366609294,
+      "TP": 549,
+      "FP": 953,
+      "FN": 613,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 41.73913043478261,
+      "precision": 38.59649122807017,
+      "recall": 45.438898450946645,
+      "TP": 528,
+      "FP": 840,
+      "FN": 634,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 42.15761285386381,
+      "precision": 37.94765840220386,
+      "recall": 47.418244406196216,
+      "TP": 551,
+      "FP": 901,
+      "FN": 611,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_682/summary.json"
+     }
+    }
+   }
+  },
+  "direct": {
+   "3407": {
+    "parent": {
+     "f1": 78.07250221043324,
+     "precision": 80.27272727272728,
+     "recall": 75.98967297762479,
+     "TP": 883,
+     "FP": 217,
+     "FN": 279,
+     "invalid": 0,
+     "source": "split_report.tar.gz:dev_anneal_3407/summary.json"
+    },
+    "grpo": {
+     "171": {
+      "f1": 77.14150496923806,
+      "precision": 85.69926393270242,
+      "recall": 70.13769363166953,
+      "TP": 815,
+      "FP": 136,
+      "FN": 347,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 80.15734265734265,
+      "precision": 81.43872113676733,
+      "recall": 78.91566265060241,
+      "TP": 917,
+      "FP": 209,
+      "FN": 245,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 78.51508120649652,
+      "precision": 85.1963746223565,
+      "recall": 72.80550774526678,
+      "TP": 846,
+      "FP": 147,
+      "FN": 316,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 79.90990990990991,
+      "precision": 83.8374291115312,
+      "recall": 76.33390705679862,
+      "TP": 887,
+      "FP": 171,
+      "FN": 275,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3407/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 78.55203619909503,
+      "precision": 82.82442748091603,
+      "recall": 74.69879518072288,
+      "TP": 868,
+      "FP": 180,
+      "FN": 294,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 80.92536010475774,
+      "precision": 82.1080602302923,
+      "recall": 79.77624784853701,
+      "TP": 927,
+      "FP": 202,
+      "FN": 235,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 80.8080808080808,
+      "precision": 86.61417322834646,
+      "recall": 75.7314974182444,
+      "TP": 880,
+      "FP": 136,
+      "FN": 282,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 81.05004101722724,
+      "precision": 77.4294670846395,
+      "recall": 85.02581755593803,
+      "TP": 988,
+      "FP": 288,
+      "FN": 174,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3407/summary.json"
+     }
+    }
+   },
+   "3408": {
+    "parent": {
+     "f1": 77.54385964912281,
+     "precision": 79.06976744186046,
+     "recall": 76.07573149741825,
+     "TP": 884,
+     "FP": 234,
+     "FN": 278,
+     "invalid": 0,
+     "source": "split_report.tar.gz:dev_anneal_3408/summary.json"
+    },
+    "grpo": {
+     "171": {
+      "f1": 76.66354264292409,
+      "precision": 84.15637860082305,
+      "recall": 70.39586919104991,
+      "TP": 818,
+      "FP": 154,
+      "FN": 344,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 77.9783393501805,
+      "precision": 81.97343453510436,
+      "recall": 74.35456110154905,
+      "TP": 864,
+      "FP": 190,
+      "FN": 298,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 79.51283166594172,
+      "precision": 80.38698328935796,
+      "recall": 78.65748709122204,
+      "TP": 914,
+      "FP": 223,
+      "FN": 248,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 79.96567996567997,
+      "precision": 79.7262617621899,
+      "recall": 80.20654044750431,
+      "TP": 932,
+      "FP": 237,
+      "FN": 230,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_grpo_nokl_3408/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 78.57142857142857,
+      "precision": 80.56057866184449,
+      "recall": 76.67814113597247,
+      "TP": 891,
+      "FP": 215,
+      "FN": 271,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 79.46902654867256,
+      "precision": 81.78506375227687,
+      "recall": 77.28055077452667,
+      "TP": 898,
+      "FP": 200,
+      "FN": 264,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 79.89843419382142,
+      "precision": 78.60116569525395,
+      "recall": 81.23924268502581,
+      "TP": 944,
+      "FP": 257,
+      "FN": 218,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 80.06644518272425,
+      "precision": 77.36757624398074,
+      "recall": 82.96041308089501,
+      "TP": 964,
+      "FP": 282,
+      "FN": 198,
+      "invalid": 0,
+      "source": "split_report.tar.gz:dev_continued_3408/summary.json"
+     }
+    }
+   }
+  }
+ },
+ "differences": [
+  {
+   "title": "GRPO minus its matched SFT control, reasoning-first",
+   "rows": [
+    {
+     "label": "Round 1",
+     "seeds": {
+      "3407": {
+       "delta": 14.31617976218601,
+       "low": 11.05932435171808,
+       "high": 17.453052352161798,
+       "origin": "recomputed from rows.jsonl",
+       "left": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_682",
+       "right": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407"
+      },
+      "3408": {
+       "delta": 12.318014915707831,
+       "low": 7.6445473907368005,
+       "high": 16.8457715336751,
+       "origin": "recomputed from rows.jsonl",
+       "left": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_682",
+       "right": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682"
+      }
+     }
+    },
+    {
+     "label": "Round 2",
+     "seeds": {
+      "3407": {
+       "delta": 6.690615632453123,
+       "low": 3.6549412156038796,
+       "high": 9.706263016470556,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop3_3407_report.tar.gz:grpo2_vs_control2_at_682.json",
+       "left": "reason_loop3_3407_report.tar.gz:dev_l_control_3407",
+       "right": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407"
+      },
+      "3408": {
+       "delta": 10.735861946379583,
+       "low": 6.6106367371595365,
+       "high": 15.506337392822672,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop3_3408_report.tar.gz:grpo2_vs_control2_at_682.json",
+       "left": "reason_loop3_3408_report.tar.gz:dev_l_control_3408",
+       "right": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408"
+      }
+     }
+    },
+    {
+     "label": "Round 3",
+     "seeds": {
+      "3407": {
+       "delta": 7.96044250575526,
+       "low": 4.231787254829966,
+       "high": 12.301279121015963,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3407_report.tar.gz:grpo_vs_control_at_682.json",
+       "left": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407",
+       "right": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407"
+      },
+      "3408": {
+       "delta": 5.639241180594956,
+       "low": 2.6974941563470245,
+       "high": 8.817269148835571,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3408_report.tar.gz:grpo_vs_control_at_682.json",
+       "left": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408",
+       "right": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "GRPO minus its matched SFT control, other formats",
+   "rows": [
+    {
+     "label": "Direct (earlier settings)",
+     "seeds": {
+      "3407": {
+       "delta": -1.1401311073173215,
+       "low": -3.348866865659439,
+       "high": 0.8853961162272439,
+       "origin": "recomputed from rows.jsonl, identical to split_report.tar.gz:grpo_nokl_vs_control_3407.json",
+       "left": "split_report.tar.gz:dev_continued_3407",
+       "right": "split_report.tar.gz:dev_grpo_nokl_3407"
+      },
+      "3408": {
+       "delta": -0.1007652170442852,
+       "low": -1.597351085042975,
+       "high": 1.3920239315205918,
+       "origin": "recomputed from rows.jsonl, identical to split_report.tar.gz:grpo_nokl_vs_control_3408.json",
+       "left": "split_report.tar.gz:dev_continued_3408",
+       "right": "split_report.tar.gz:dev_grpo_nokl_3408"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "SFT of a round minus SFT of the previous round",
+   "rows": [
+    {
+     "label": "Round 2",
+     "seeds": {
+      "3407": {
+       "delta": 14.575656123798304,
+       "low": 10.940151492226363,
+       "high": 18.24030464617104,
+       "origin": "reason_loop3_3407_report.tar.gz:sft2_vs_sft1.json (not recomputed)",
+       "left": null,
+       "right": null
+      },
+      "3408": {
+       "delta": 9.897504346404062,
+       "low": 6.517326053744382,
+       "high": 12.844756815923263,
+       "origin": "reason_loop3_3408_report.tar.gz:sft2_vs_sft1.json (not recomputed)",
+       "left": null,
+       "right": null
+      }
+     }
+    },
+    {
+     "label": "Round 3",
+     "seeds": {
+      "3407": {
+       "delta": 2.6005327503152653,
+       "low": 1.0485867048357966,
+       "high": 4.221157317000069,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3407_report.tar.gz:sft_vs_previous_sft.json",
+       "left": "reason_loop3_3407_report.tar.gz:dev_think_3407_epoch_1",
+       "right": "reason_loop_round3_3407_report.tar.gz:dev_think_3407_epoch_1"
+      },
+      "3408": {
+       "delta": 6.8837243476843,
+       "low": 4.791040781794948,
+       "high": 8.732028380534745,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3408_report.tar.gz:sft_vs_previous_sft.json",
+       "left": "reason_loop3_3408_report.tar.gz:dev_think_3408_epoch_1",
+       "right": "reason_loop_round3_3408_report.tar.gz:dev_think_3408_epoch_1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "GRPO of a round minus GRPO of the previous round",
+   "rows": [
+    {
+     "label": "Round 2",
+     "seeds": {
+      "3407": {
+       "delta": 2.9768593096610285,
+       "low": 1.4159663204872497,
+       "high": 4.662076483730604,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop3_3407_report.tar.gz:grpo2_vs_grpo1_at_682.json",
+       "left": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407",
+       "right": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407"
+      },
+      "3408": {
+       "delta": 5.389154037435118,
+       "low": 3.8453002115247714,
+       "high": 6.988677529748843,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop3_3408_report.tar.gz:grpo2_vs_grpo1_at_682.json",
+       "left": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682",
+       "right": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408"
+      }
+     }
+    },
+    {
+     "label": "Round 3",
+     "seeds": {
+      "3407": {
+       "delta": 4.725879987957493,
+       "low": 2.1632763951718315,
+       "high": 7.832679227563255,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3407_report.tar.gz:grpo_vs_previous_grpo_at_682.json",
+       "left": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407",
+       "right": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407"
+      },
+      "3408": {
+       "delta": 3.2413780881439647,
+       "low": 1.4295673336631287,
+       "high": 4.966136395113329,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3408_report.tar.gz:grpo_vs_previous_grpo_at_682.json",
+       "left": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408",
+       "right": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "GRPO of a round minus continued GRPO, equal updates",
+   "rows": [
+    {
+     "label": "Round 2 (1,364 updates)",
+     "seeds": {
+      "3407": {
+       "delta": -1.0362766920732014,
+       "low": -3.3347118126383357,
+       "high": 1.2717649165212008,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop3_3407_report.tar.gz:grpo2_at_682_vs_grpo1_at_1364.json",
+       "left": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1364",
+       "right": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407"
+      },
+      "3408": {
+       "delta": -1.5050812066918717,
+       "low": -3.2063288585027716,
+       "high": 0.32779508266091995,
+       "origin": "recomputed from rows.jsonl",
+       "left": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1364",
+       "right": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408"
+      }
+     }
+    },
+    {
+     "label": "Round 3 (2,046 updates)",
+     "seeds": {
+      "3407": {
+       "delta": -3.216612501173677,
+       "low": -4.735095413061519,
+       "high": -1.5387679524841102,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3407_report.tar.gz:rounds_vs_plain_grpo_same_updates.json",
+       "left": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2046",
+       "right": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407"
+      },
+      "3408": {
+       "delta": -2.0198905250173427,
+       "low": -3.728771466272862,
+       "high": -0.2831074479898388,
+       "origin": "recomputed from rows.jsonl, identical to reason_loop_round3_3408_report.tar.gz:rounds_vs_plain_grpo_same_updates.json",
+       "left": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2046",
+       "right": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "label": "Direct: vote of four",
+   "kind": "sft",
+   "gap": false,
+   "points": {
+    "vote": {
+     "dev": 83.25561678677406,
+     "test": 80.34782608695652,
+     "bc8": 75.97187424230178,
+     "step": null,
+     "source": "vote1_report.tar.gz:vote1_report.json"
+    }
+   }
+  },
+  {
+   "label": "Direct: single models",
+   "kind": "sft",
+   "gap": true,
+   "points": {
+    "3407": {
+     "dev": 83.35429769392033,
+     "test": 80.2405498281787,
+     "bc8": 75.34369153176604,
+     "step": null,
+     "source": "vote1_report.tar.gz:vote1_report.json, final_*_A1_3407/summary.json"
+    },
+    "3408": {
+     "dev": 80.64798598949213,
+     "test": 77.96155565489495,
+     "bc8": 75.26359832635984,
+     "step": null,
+     "source": "vote1_report.tar.gz:vote1_report.json, final_*_A1_3408/summary.json"
+    },
+    "3409": {
+     "dev": 81.01709776413854,
+     "test": 77.30786721236926,
+     "bc8": 75.15976429579219,
+     "step": null,
+     "source": "vote1_report.tar.gz:vote1_report.json, final_*_A1_3409/summary.json"
+    },
+    "3410": {
+     "dev": 81.39023317201935,
+     "test": 80.87631218621634,
+     "bc8": 75.05013368983957,
+     "step": null,
+     "source": "vote1_report.tar.gz:vote1_report.json, final_*_A1_3410/summary.json"
+    }
+   }
+  },
+  {
+   "label": "SFT 2",
+   "kind": "sft",
+   "gap": false,
+   "points": {
+    "3407": {
+     "dev": 52.07848353841038,
+     "test": 51.841155234657045,
+     "bc8": 54.93658468222269,
+     "step": null,
+     "source": "reason_loop3_3407_report.tar.gz:dev_think_3407_epoch_1, final_test_sft2, final_bc8_sft2"
+    },
+    "3408": {
+     "dev": 49.65434325217914,
+     "test": 49.89966555183947,
+     "bc8": 53.02808302808303,
+     "step": null,
+     "source": "reason_loop3_3408_report.tar.gz:dev_think_3408_epoch_1, final_test_sft2, final_bc8_sft2"
+    }
+   }
+  },
+  {
+   "label": "Control 2",
+   "kind": "control",
+   "gap": false,
+   "points": {
+    "3407": {
+     "dev": 51.8049869743208,
+     "test": 52.39459680720425,
+     "bc8": 53.80172482000158,
+     "step": 513,
+     "source": "reason_loop3_3407_report.tar.gz:dev_l_control_3407_step_513, final_test_l_control, final_bc8_l_control"
+    },
+    "3408": {
+     "dev": 50.66666666666667,
+     "test": 51.19760479041916,
+     "bc8": 54.384290195008866,
+     "step": 342,
+     "source": "reason_loop3_3408_report.tar.gz:dev_l_control_3408_step_342, final_test_l_control, final_bc8_l_control"
+    }
+   }
+  },
+  {
+   "label": "GRPO 2",
+   "kind": "grpo",
+   "gap": true,
+   "points": {
+    "3407": {
+     "dev": 57.61480013214404,
+     "test": 57.69373377827215,
+     "bc8": 61.53628918384637,
+     "step": 513,
+     "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407_step_513, final_test_l_grpo, final_bc8_l_grpo"
+    },
+    "3408": {
+     "dev": 60.27972027972028,
+     "test": 59.43536404160476,
+     "bc8": 61.842011539283426,
+     "step": 513,
+     "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408_step_513, final_test_l_grpo, final_bc8_l_grpo"
+    }
+   }
+  },
+  {
+   "label": "SFT 3",
+   "kind": "sft",
+   "gap": false,
+   "points": {
+    "3407": {
+     "dev": 54.67901628872565,
+     "test": 54.22885572139303,
+     "bc8": 57.98308043507453,
+     "step": null,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_think_3407_epoch_1, final_test_sft, final_bc8_sft"
+    },
+    "3408": {
+     "dev": 56.53806759986344,
+     "test": 58.17113477781858,
+     "bc8": 59.73233478954303,
+     "step": null,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_think_3408_epoch_1, final_test_sft, final_bc8_sft"
+    }
+   }
+  },
+  {
+   "label": "Control 3",
+   "kind": "control",
+   "gap": false,
+   "points": {
+    "3407": {
+     "dev": 55.10723373318793,
+     "test": 54.3953776310359,
+     "bc8": 58.56002480043401,
+     "step": 513,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407_step_513, final_test_l_control, final_bc8_l_control"
+    },
+    "3408": {
+     "dev": 59.21495327102804,
+     "test": 57.97216699801193,
+     "bc8": 60.007521624670936,
+     "step": 342,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408_step_342, final_test_l_control, final_bc8_l_control"
+    }
+   }
+  },
+  {
+   "label": "GRPO 3",
+   "kind": "grpo",
+   "gap": false,
+   "points": {
+    "3407": {
+     "dev": 62.13271706833938,
+     "test": 64.6996089584074,
+     "bc8": 64.13013509787703,
+     "step": 682,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407, final_test_l_grpo, final_bc8_l_grpo"
+    },
+    "3408": {
+     "dev": 63.106159895150725,
+     "test": 65.52447552447552,
+     "bc8": 64.70549084858568,
+     "step": 682,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408, final_test_l_grpo, final_bc8_l_grpo"
+    }
+   }
+  }
+ ],
+ "format_table": [
+  {
+   "label": "Untrained model, direct prompt",
+   "f1": {
+    "3407": 32.52055980378012
+   },
+   "delta": {},
+   "single": true
+  },
+  {
+   "label": "Direct",
+   "f1": {
+    "3407": 77.12082262210797,
+    "3408": 78.00562927221551
+   },
+   "delta": {},
+   "single": false
+  },
+  {
+   "label": "Label-first",
+   "f1": {
+    "3407": 73.07692307692307,
+    "3408": 72.06290471785384
+   },
+   "delta": {
+    "3407": [
+     -4.0438995451848925,
+     -6.119157051808322,
+     -1.9230252916898727
+    ],
+    "3408": [
+     -5.9427245543616785,
+     -9.349793657137429,
+     -2.6365173310202827
+    ]
+   },
+   "single": false
+  },
+  {
+   "label": "Reasoning-first",
+   "f1": {
+    "3407": 37.50282741461208,
+    "3408": 39.756838905775076
+   },
+   "delta": {
+    "3407": [
+     -39.61799520749589,
+     -45.09227583233345,
+     -34.18878474853265
+    ],
+    "3408": [
+     -38.24879036644044,
+     -44.58852516381241,
+     -31.807826320021437
+    ]
+   },
+   "single": false
+  }
+ ],
+ "loop": {
+  "3407": {
+   "1": {
+    "sft": {
+     "f1": 37.50282741461208,
+     "precision": 25.437250690395828,
+     "recall": 71.34251290877796,
+     "TP": 829,
+     "FP": 2430,
+     "FN": 333,
+     "invalid": 0,
+     "source": "reason_loop3_3407_report.tar.gz:sft2_vs_sft1.json (left)"
+    },
+    "control": {
+     "f1": 40.11379800853485,
+     "precision": 34.18181818181818,
+     "recall": 48.53700516351119,
+     "TP": 564,
+     "FP": 1086,
+     "FN": 598,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_682/summary.json"
+    },
+    "grpo": {
+     "f1": 54.42997777072086,
+     "precision": 43.130347257171614,
+     "recall": 73.75215146299485,
+     "TP": 857,
+     "FP": 1130,
+     "FN": 305,
+     "invalid": 1,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407/summary.json"
+    },
+    "plain": {
+     "f1": 54.42997777072086,
+     "precision": 43.130347257171614,
+     "recall": 73.75215146299485,
+     "TP": 857,
+     "FP": 1130,
+     "FN": 305,
+     "invalid": 1,
+     "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407/summary.json"
+    }
+   },
+   "2": {
+    "sft": {
+     "f1": 52.07848353841038,
+     "precision": 42.4390243902439,
+     "recall": 67.38382099827884,
+     "TP": 783,
+     "FP": 1062,
+     "FN": 379,
+     "invalid": 0,
+     "source": "reason_loop3_3407_report.tar.gz:dev_think_3407_epoch_1/summary.json"
+    },
+    "control": {
+     "f1": 50.71622144792877,
+     "precision": 46.094299788881074,
+     "recall": 56.36833046471601,
+     "TP": 655,
+     "FP": 766,
+     "FN": 507,
+     "invalid": 0,
+     "source": "reason_loop3_3407_report.tar.gz:dev_l_control_3407/summary.json"
+    },
+    "grpo": {
+     "f1": 57.40683708038189,
+     "precision": 44.700239808153476,
+     "recall": 80.20654044750431,
+     "TP": 932,
+     "FP": 1153,
+     "FN": 230,
+     "invalid": 2,
+     "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407/summary.json"
+    },
+    "plain": {
+     "f1": 58.44311377245509,
+     "precision": 44.81175390266299,
+     "recall": 83.99311531841653,
+     "TP": 976,
+     "FP": 1202,
+     "FN": 186,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_1364/summary.json"
+    }
+   },
+   "3": {
+    "sft": {
+     "f1": 54.67901628872565,
+     "precision": 43.47384459116302,
+     "recall": 73.66609294320138,
+     "TP": 856,
+     "FP": 1113,
+     "FN": 306,
+     "invalid": 1,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_think_3407_epoch_1/summary.json"
+    },
+    "control": {
+     "f1": 54.17227456258412,
+     "precision": 44.47513812154696,
+     "recall": 69.27710843373494,
+     "TP": 805,
+     "FP": 1005,
+     "FN": 357,
+     "invalid": 3,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407/summary.json"
+    },
+    "grpo": {
+     "f1": 62.13271706833938,
+     "precision": 50.40171397964649,
+     "recall": 80.98106712564544,
+     "TP": 941,
+     "FP": 926,
+     "FN": 221,
+     "invalid": 3,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407/summary.json"
+    },
+    "plain": {
+     "f1": 65.34932956951306,
+     "precision": 55.38277511961722,
+     "recall": 79.69018932874354,
+     "TP": 926,
+     "FP": 746,
+     "FN": 236,
+     "invalid": 13,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3407_step_2046/summary.json"
+    }
+   }
+  },
+  "3408": {
+   "1": {
+    "sft": {
+     "f1": 39.756838905775076,
+     "precision": 30.73308270676692,
+     "recall": 56.28227194492255,
+     "TP": 654,
+     "FP": 1474,
+     "FN": 508,
+     "invalid": 0,
+     "source": "reason_loop3_3408_report.tar.gz:sft2_vs_sft1.json (left)"
+    },
+    "control": {
+     "f1": 42.15761285386381,
+     "precision": 37.94765840220386,
+     "recall": 47.418244406196216,
+     "TP": 551,
+     "FP": 901,
+     "FN": 611,
+     "invalid": 0,
+     "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_682/summary.json"
+    },
+    "grpo": {
+     "f1": 54.475627769571645,
+     "precision": 41.47548358074673,
+     "recall": 79.34595524956971,
+     "TP": 922,
+     "FP": 1301,
+     "FN": 240,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682/summary.json"
+    },
+    "plain": {
+     "f1": 54.475627769571645,
+     "precision": 41.47548358074673,
+     "recall": 79.34595524956971,
+     "TP": 922,
+     "FP": 1301,
+     "FN": 240,
+     "invalid": 2,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682/summary.json"
+    }
+   },
+   "2": {
+    "sft": {
+     "f1": 49.65434325217914,
+     "precision": 38.15242494226328,
+     "recall": 71.08433734939759,
+     "TP": 826,
+     "FP": 1339,
+     "FN": 336,
+     "invalid": 1,
+     "source": "reason_loop3_3408_report.tar.gz:dev_think_3408_epoch_1/summary.json"
+    },
+    "control": {
+     "f1": 49.12891986062718,
+     "precision": 41.276346604215455,
+     "recall": 60.67125645438899,
+     "TP": 705,
+     "FP": 1003,
+     "FN": 457,
+     "invalid": 1,
+     "source": "reason_loop3_3408_report.tar.gz:dev_l_control_3408/summary.json"
+    },
+    "grpo": {
+     "f1": 59.864781807006764,
+     "precision": 46.558317399617586,
+     "recall": 83.8209982788296,
+     "TP": 974,
+     "FP": 1118,
+     "FN": 188,
+     "invalid": 10,
+     "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408/summary.json"
+    },
+    "plain": {
+     "f1": 61.369863013698634,
+     "precision": 50.96700796359499,
+     "recall": 77.10843373493977,
+     "TP": 896,
+     "FP": 862,
+     "FN": 266,
+     "invalid": 4,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_1364/summary.json"
+    }
+   },
+   "3": {
+    "sft": {
+     "f1": 56.53806759986344,
+     "precision": 46.859083191850594,
+     "recall": 71.25645438898451,
+     "TP": 828,
+     "FP": 939,
+     "FN": 334,
+     "invalid": 2,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_think_3408_epoch_1/summary.json"
+    },
+    "control": {
+     "f1": 57.46691871455577,
+     "precision": 51.24747134187457,
+     "recall": 65.40447504302927,
+     "TP": 760,
+     "FP": 723,
+     "FN": 402,
+     "invalid": 2,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408/summary.json"
+    },
+    "grpo": {
+     "f1": 63.106159895150725,
+     "precision": 50.95238095238095,
+     "recall": 82.87435456110155,
+     "TP": 963,
+     "FP": 927,
+     "FN": 199,
+     "invalid": 16,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408/summary.json"
+    },
+    "plain": {
+     "f1": 65.12605042016807,
+     "precision": 54.89964580873672,
+     "recall": 80.03442340791739,
+     "TP": 930,
+     "FP": 764,
+     "FN": 232,
+     "invalid": 11,
+     "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_2046/summary.json"
+    }
+   }
+  }
+ },
+ "loop_curves": {
+  "3407": {
+   "1": {
+    "sft": {
+     "f1": 37.50282741461208,
+     "precision": 25.437250690395828,
+     "recall": 71.34251290877796,
+     "TP": 829,
+     "FP": 2430,
+     "FN": 333,
+     "invalid": 0,
+     "source": "reason_loop3_3407_report.tar.gz:sft2_vs_sft1.json (left)"
+    },
+    "grpo": {
+     "171": {
+      "f1": 46.68567355666429,
+      "precision": 39.84184914841849,
+      "recall": 56.36833046471601,
+      "TP": 655,
+      "FP": 989,
+      "FN": 507,
+      "invalid": 0,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 49.31353320257775,
+      "precision": 36.56003323639385,
+      "recall": 75.7314974182444,
+      "TP": 880,
+      "FP": 1527,
+      "FN": 282,
+      "invalid": 0,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 52.049316894368545,
+      "precision": 42.46873300706906,
+      "recall": 67.21170395869191,
+      "TP": 781,
+      "FP": 1058,
+      "FN": 381,
+      "invalid": 0,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 54.42997777072086,
+      "precision": 43.130347257171614,
+      "recall": 73.75215146299485,
+      "TP": 857,
+      "FP": 1130,
+      "FN": 305,
+      "invalid": 1,
+      "source": "reason_grpo2_report.tar.gz:dev_r_grpo_bal_3407/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 39.267767408470924,
+      "precision": 33.68226600985222,
+      "recall": 47.07401032702238,
+      "TP": 547,
+      "FP": 1077,
+      "FN": 615,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 39.619187110948374,
+      "precision": 34.480560866794136,
+      "recall": 46.55765920826162,
+      "TP": 541,
+      "FP": 1028,
+      "FN": 621,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 40.0,
+      "precision": 34.452736318407965,
+      "recall": 47.67641996557659,
+      "TP": 554,
+      "FP": 1054,
+      "FN": 608,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 40.11379800853485,
+      "precision": 34.18181818181818,
+      "recall": 48.53700516351119,
+      "TP": 564,
+      "FP": 1086,
+      "FN": 598,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3407_step_682/summary.json"
+     }
+    }
+   },
+   "2": {
+    "sft": {
+     "f1": 52.07848353841038,
+     "precision": 42.4390243902439,
+     "recall": 67.38382099827884,
+     "TP": 783,
+     "FP": 1062,
+     "FN": 379,
+     "invalid": 0,
+     "source": "reason_loop3_3407_report.tar.gz:dev_think_3407_epoch_1/summary.json"
+    },
+    "grpo": {
+     "171": {
+      "f1": 54.90995582738702,
+      "precision": 45.36777091521617,
+      "recall": 69.53528399311531,
+      "TP": 808,
+      "FP": 973,
+      "FN": 354,
+      "invalid": 0,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 55.50416281221091,
+      "precision": 43.24843825084094,
+      "recall": 77.4526678141136,
+      "TP": 900,
+      "FP": 1181,
+      "FN": 262,
+      "invalid": 1,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 57.61480013214404,
+      "precision": 46.756032171581765,
+      "recall": 75.04302925989673,
+      "TP": 872,
+      "FP": 993,
+      "FN": 290,
+      "invalid": 2,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 57.40683708038189,
+      "precision": 44.700239808153476,
+      "recall": 80.20654044750431,
+      "TP": 932,
+      "FP": 1153,
+      "FN": 230,
+      "invalid": 2,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_grpo_3407/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 51.53003400075558,
+      "precision": 45.925925925925924,
+      "recall": 58.69191049913941,
+      "TP": 682,
+      "FP": 803,
+      "FN": 480,
+      "invalid": 0,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_control_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 50.70422535211267,
+      "precision": 46.48493543758967,
+      "recall": 55.76592082616179,
+      "TP": 648,
+      "FP": 746,
+      "FN": 514,
+      "invalid": 1,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_control_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 51.8049869743208,
+      "precision": 45.63934426229508,
+      "recall": 59.896729776247845,
+      "TP": 696,
+      "FP": 829,
+      "FN": 466,
+      "invalid": 0,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_control_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 50.71622144792877,
+      "precision": 46.094299788881074,
+      "recall": 56.36833046471601,
+      "TP": 655,
+      "FP": 766,
+      "FN": 507,
+      "invalid": 0,
+      "source": "reason_loop3_3407_report.tar.gz:dev_l_control_3407/summary.json"
+     }
+    }
+   },
+   "3": {
+    "sft": {
+     "f1": 54.67901628872565,
+     "precision": 43.47384459116302,
+     "recall": 73.66609294320138,
+     "TP": 856,
+     "FP": 1113,
+     "FN": 306,
+     "invalid": 1,
+     "source": "reason_loop_round3_3407_report.tar.gz:dev_think_3407_epoch_1/summary.json"
+    },
+    "grpo": {
+     "171": {
+      "f1": 57.60214333556597,
+      "precision": 47.14912280701755,
+      "recall": 74.01032702237521,
+      "TP": 860,
+      "FP": 964,
+      "FN": 302,
+      "invalid": 2,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 58.42349304482226,
+      "precision": 45.58610709117221,
+      "recall": 81.32530120481928,
+      "TP": 945,
+      "FP": 1128,
+      "FN": 217,
+      "invalid": 3,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 61.288180610889775,
+      "precision": 49.891891891891895,
+      "recall": 79.43201376936317,
+      "TP": 923,
+      "FP": 927,
+      "FN": 239,
+      "invalid": 4,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 62.13271706833938,
+      "precision": 50.40171397964649,
+      "recall": 80.98106712564544,
+      "TP": 941,
+      "FP": 926,
+      "FN": 221,
+      "invalid": 3,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_grpo_3407/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 54.926624737945495,
+      "precision": 46.23529411764706,
+      "recall": 67.64199655765921,
+      "TP": 786,
+      "FP": 914,
+      "FN": 376,
+      "invalid": 3,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407_step_171/summary.json"
+     },
+     "342": {
+      "f1": 54.790631653655076,
+      "precision": 46.61835748792271,
+      "recall": 66.43717728055077,
+      "TP": 772,
+      "FP": 884,
+      "FN": 390,
+      "invalid": 4,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407_step_342/summary.json"
+     },
+     "513": {
+      "f1": 55.10723373318793,
+      "precision": 47.70295783511643,
+      "recall": 65.23235800344234,
+      "TP": 758,
+      "FP": 831,
+      "FN": 404,
+      "invalid": 2,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407_step_513/summary.json"
+     },
+     "682": {
+      "f1": 54.17227456258412,
+      "precision": 44.47513812154696,
+      "recall": 69.27710843373494,
+      "TP": 805,
+      "FP": 1005,
+      "FN": 357,
+      "invalid": 3,
+      "source": "reason_loop_round3_3407_report.tar.gz:dev_l_control_3407/summary.json"
+     }
+    }
+   }
+  },
+  "3408": {
+   "1": {
+    "sft": {
+     "f1": 39.756838905775076,
+     "precision": 30.73308270676692,
+     "recall": 56.28227194492255,
+     "TP": 654,
+     "FP": 1474,
+     "FN": 508,
+     "invalid": 0,
+     "source": "reason_loop3_3408_report.tar.gz:sft2_vs_sft1.json (left)"
+    },
+    "grpo": {
+     "171": {
+      "f1": 46.68989547038328,
+      "precision": 42.43490499648135,
+      "recall": 51.893287435456116,
+      "TP": 603,
+      "FP": 818,
+      "FN": 559,
+      "invalid": 1,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 50.814332247557005,
+      "precision": 40.88050314465409,
+      "recall": 67.12564543889845,
+      "TP": 780,
+      "FP": 1128,
+      "FN": 382,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 53.216190775023534,
+      "precision": 41.876543209876544,
+      "recall": 72.9776247848537,
+      "TP": 848,
+      "FP": 1177,
+      "FN": 314,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 54.475627769571645,
+      "precision": 41.47548358074673,
+      "recall": 79.34595524956971,
+      "TP": 922,
+      "FP": 1301,
+      "FN": 240,
+      "invalid": 2,
+      "source": "plateau_dev_scores.tar.gz:dev_p_grpo_3408_step_682/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 38.427239562221324,
+      "precision": 36.321839080459775,
+      "recall": 40.79173838209983,
+      "TP": 474,
+      "FP": 831,
+      "FN": 688,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 41.21621621621622,
+      "precision": 36.55126498002663,
+      "recall": 47.246127366609294,
+      "TP": 549,
+      "FP": 953,
+      "FN": 613,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 41.73913043478261,
+      "precision": 38.59649122807017,
+      "recall": 45.438898450946645,
+      "TP": 528,
+      "FP": 840,
+      "FN": 634,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 42.15761285386381,
+      "precision": 37.94765840220386,
+      "recall": 47.418244406196216,
+      "TP": 551,
+      "FP": 901,
+      "FN": 611,
+      "invalid": 0,
+      "source": "plateau_dev_scores.tar.gz:dev_p_control_3408_step_682/summary.json"
+     }
+    }
+   },
+   "2": {
+    "sft": {
+     "f1": 49.65434325217914,
+     "precision": 38.15242494226328,
+     "recall": 71.08433734939759,
+     "TP": 826,
+     "FP": 1339,
+     "FN": 336,
+     "invalid": 1,
+     "source": "reason_loop3_3408_report.tar.gz:dev_think_3408_epoch_1/summary.json"
+    },
+    "grpo": {
+     "171": {
+      "f1": 53.860759493670884,
+      "precision": 42.592592592592595,
+      "recall": 73.23580034423408,
+      "TP": 851,
+      "FP": 1147,
+      "FN": 311,
+      "invalid": 1,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 57.9541566883339,
+      "precision": 48.097671777399206,
+      "recall": 72.89156626506023,
+      "TP": 847,
+      "FP": 914,
+      "FN": 315,
+      "invalid": 3,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 60.27972027972028,
+      "precision": 50.765606595995294,
+      "recall": 74.18244406196214,
+      "TP": 862,
+      "FP": 836,
+      "FN": 300,
+      "invalid": 11,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 59.864781807006764,
+      "precision": 46.558317399617586,
+      "recall": 83.8209982788296,
+      "TP": 974,
+      "FP": 1118,
+      "FN": 188,
+      "invalid": 10,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_grpo_3408/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 50.50641458474004,
+      "precision": 41.55555555555556,
+      "recall": 64.37177280550775,
+      "TP": 748,
+      "FP": 1052,
+      "FN": 414,
+      "invalid": 2,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_control_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 50.66666666666667,
+      "precision": 41.34929270946681,
+      "recall": 65.40447504302927,
+      "TP": 760,
+      "FP": 1078,
+      "FN": 402,
+      "invalid": 2,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_control_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 49.68944099378882,
+      "precision": 41.474654377880185,
+      "recall": 61.96213425129088,
+      "TP": 720,
+      "FP": 1016,
+      "FN": 442,
+      "invalid": 0,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_control_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 49.12891986062718,
+      "precision": 41.276346604215455,
+      "recall": 60.67125645438899,
+      "TP": 705,
+      "FP": 1003,
+      "FN": 457,
+      "invalid": 1,
+      "source": "reason_loop3_3408_report.tar.gz:dev_l_control_3408/summary.json"
+     }
+    }
+   },
+   "3": {
+    "sft": {
+     "f1": 56.53806759986344,
+     "precision": 46.859083191850594,
+     "recall": 71.25645438898451,
+     "TP": 828,
+     "FP": 939,
+     "FN": 334,
+     "invalid": 2,
+     "source": "reason_loop_round3_3408_report.tar.gz:dev_think_3408_epoch_1/summary.json"
+    },
+    "grpo": {
+     "171": {
+      "f1": 60.11071312276132,
+      "precision": 48.34992142482976,
+      "recall": 79.43201376936317,
+      "TP": 923,
+      "FP": 986,
+      "FN": 239,
+      "invalid": 7,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 61.528105015146416,
+      "precision": 50.52515201768934,
+      "recall": 78.65748709122204,
+      "TP": 914,
+      "FP": 895,
+      "FN": 248,
+      "invalid": 8,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 61.63765312701482,
+      "precision": 49.27835051546392,
+      "recall": 82.27194492254733,
+      "TP": 956,
+      "FP": 984,
+      "FN": 206,
+      "invalid": 10,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 63.106159895150725,
+      "precision": 50.95238095238095,
+      "recall": 82.87435456110155,
+      "TP": 963,
+      "FP": 927,
+      "FN": 199,
+      "invalid": 16,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_grpo_3408/summary.json"
+     }
+    },
+    "control": {
+     "171": {
+      "f1": 58.12340270171595,
+      "precision": 50.47558655675333,
+      "recall": 68.50258175559381,
+      "TP": 796,
+      "FP": 781,
+      "FN": 366,
+      "invalid": 2,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408_step_171/summary.json"
+     },
+     "342": {
+      "f1": 59.21495327102804,
+      "precision": 52.34633179114342,
+      "recall": 68.15834767641996,
+      "TP": 792,
+      "FP": 721,
+      "FN": 370,
+      "invalid": 4,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408_step_342/summary.json"
+     },
+     "513": {
+      "f1": 57.47126436781609,
+      "precision": 50.4885993485342,
+      "recall": 66.69535283993116,
+      "TP": 775,
+      "FP": 760,
+      "FN": 387,
+      "invalid": 3,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408_step_513/summary.json"
+     },
+     "682": {
+      "f1": 57.46691871455577,
+      "precision": 51.24747134187457,
+      "recall": 65.40447504302927,
+      "TP": 760,
+      "FP": 723,
+      "FN": 402,
+      "invalid": 2,
+      "source": "reason_loop_round3_3408_report.tar.gz:dev_l_control_3408/summary.json"
+     }
+    }
+   }
+  }
+ }
+}

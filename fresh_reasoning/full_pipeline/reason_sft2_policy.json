@@ -1,0 +1,137 @@
+{
+  "protocol": "guideline-rubric-sft-v1",
+  "experiment": "sft2",
+  "approved": "Owner decision 2026-11-16: corrected guideline rubric from now on; old-rubric runs cancelled; fixes per hard-core group; Bender; no smoke jobs; GRPO arm G for reasoning-first added (owner: GRPO is required, 2026-11-16)",
+  "seeds": [
+    3407,
+    3408
+  ],
+  "seed": 3407,
+  "arms": {
+    "direct": "decision only",
+    "label_first": "decision then reasoning",
+    "think": "reasoning then decision"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "stage0": {
+    "part": null,
+    "teacher": "original student model, no adapter",
+    "selection": "first sampled completion that is valid and matches the gold label; else first valid hinted completion stating the gold label",
+    "max_unusable_fraction": 0.02
+  },
+  "sft": {
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "selection": "per format: epoch with the highest two-seed mean Dev Relation F1, earliest tie"
+  },
+  "phases": {
+    "rc_direct": {
+      "part": null,
+      "prompts_per_update": 4,
+      "grpo": false,
+      "beta": null,
+      "parent": "sft",
+      "arm": "direct",
+      "traces": null
+    },
+    "rc_label_first": {
+      "part": null,
+      "prompts_per_update": 4,
+      "grpo": false,
+      "beta": null,
+      "parent": "sft",
+      "arm": "label_first",
+      "traces": "all"
+    },
+    "rc_think": {
+      "part": null,
+      "prompts_per_update": 4,
+      "grpo": false,
+      "beta": null,
+      "parent": "sft",
+      "arm": "think",
+      "traces": "all"
+    },
+    "g_think": {
+      "part": null,
+      "prompts_per_update": 4,
+      "grpo": true,
+      "beta": 1e-09,
+      "parent": "sft",
+      "arm": "think",
+      "traces": null
+    }
+  },
+  "continuation_learning_rate": 5e-06,
+  "checkpoint_interval": 250,
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.2,
+    "predicted_relation_share": [
+      0.05,
+      0.8
+    ]
+  },
+  "final": {
+    "splits": [
+      "test",
+      "bc8"
+    ],
+    "models": {
+      "A": {
+        "role": "primary",
+        "description": "Five-epoch SFT on all Train pairs with the guideline rubric and mixed-pair oversampling; epoch per arm by the mean-Dev rule"
+      },
+      "B": {
+        "role": "secondary",
+        "description": "A plus one SFT pass over all Train pairs at 5e-6, same traces"
+      },
+      "G": {
+        "role": "grpo",
+        "arms": [
+          "think"
+        ],
+        "description": "Selected think SFT epoch plus one GRPO pass over all Train pairs: same prompt schedule and number of updates as B, 8 samples per prompt, no KL penalty, behaviour stop 5-80% predicted Relation"
+      }
+    },
+    "vote": "Per arm: Relation if at least 2 of the 4 adapters (A and B, seeds 3407 and 3408) predict Relation",
+    "rule": "Every model, seed, format and vote is reported whatever its score. Test and BC8 are evaluated once each, after the Dev-based epoch rule has fixed the models, and are not used for any later choice.",
+    "vote_with_G": "think only: Relation if at least 3 of the 6 adapters (A, B, G x two seeds) predict Relation; reported next to the A/B vote",
+    "comparison": "G vs B is the matched GRPO-vs-more-SFT comparison (same parent, prompts and updates)"
+  },
+  "references_direct": {
+    "A_test": 0.7923,
+    "A_bc8": 0.7433,
+    "B_test": 0.7974,
+    "B_bc8": 0.747,
+    "E4_test": 0.8043,
+    "E4_bc8": 0.7522,
+    "A_dev": 0.8214,
+    "B_dev": 0.8329
+  },
+  "deviation_from_direct_recipe": "Identical data, epochs, learning rates, LoRA settings, seeds and selection rule; only the output contains reasoning and the loss weights the reasoning segment at 0.25. Selection has no performance floor: both formats continue whatever their Dev score.",
+  "test_inference": true,
+  "rubric": "guideline",
+  "smoke_required": false,
+  "oversample": {
+    "factor": 2,
+    "definition": "Train pairs whose 8 samples from the original model (trace stage) disagree in correctness (1-7 correct): learnable borderline pairs. Pairs wrong in all 8 are not oversampled, because probable gold errors cannot be separated from model errors.",
+    "applies_to": "five-epoch SFT of every arm; not the 5e-6 pass"
+  },
+  "group_fixes": {
+    "A_probable_gold_errors": "labels unchanged, not upweighted; reported as a ceiling",
+    "B_conventions": "guideline rubric rules 5-7, 8 and 13",
+    "C_model_errors": "reasoning traces under the guideline rubric; 2x oversampling of mixed pairs"
+  }
+}

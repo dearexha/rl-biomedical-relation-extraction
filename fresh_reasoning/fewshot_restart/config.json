@@ -1,0 +1,81 @@
+{
+  "protocol": "fewshot-4b-all-candidate-v1",
+  "status": "fresh 4B standalone gold-only baseline; teacher/reasoning/GRPO paused",
+  "model_id": "Qwen/Qwen3-4B",
+  "teacher_id": "Qwen/Qwen3-32B",
+  "enable_thinking": false,
+  "seeds": [
+    3407,
+    3408
+  ],
+  "scope": "released-biored-binary-gold-entities",
+  "segmentation": "punctuation-whitespace-v1",
+  "pilot_documents": 0,
+  "pilot_seed": 149,
+  "negative_ratio": null,
+  "sampling": "all positives and uniform negatives per split; frozen once, shared by seeds/arms",
+  "max_length": 4096,
+  "max_new_tokens": 256,
+  "eval_batch_size": 4,
+  "teacher_quality": {
+    "confirmation_pairs_per_label": 100,
+    "max_pairs_per_document": 4,
+    "sample_seed": 3419,
+    "review_pairs_per_label": 40,
+    "min_valid_fraction": 0.98,
+    "min_agreement_per_label": 0.75,
+    "max_per_label_drop_vs_control": 0.02,
+    "min_semantic_support_per_label": 0.9,
+    "max_semantic_drop_vs_control": 0.0
+  },
+  "accepted_coverage": {
+    "min_main_pairs_per_label": 100,
+    "max_positive_prior_shift": 0.1,
+    "max_class_acceptance_gap": 0.15
+  },
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "gradient_accumulation": 4,
+  "epochs": 5,
+  "loss_weights": {
+    "answer": 1.0,
+    "evidence": 0.25,
+    "explanation": 0.25
+  },
+  "continuation_steps": 200,
+  "continuation_learning_rate": 1e-06,
+  "grpo": {
+    "group_size": 4,
+    "temperature": 0.8,
+    "beta": 0.04,
+    "max_mean_kl": 0.1
+  },
+  "fallback": {
+    "absolute_f1_drop": 0.03,
+    "rule": "best two-seed fresh mean below two-seed retained mean minus 0.03 on complete Dev"
+  },
+  "hashes": {
+    "train": "472cf3a38aa1732c08918e561a86a28d331b80ecddc7f77b3de02cc705181b81",
+    "dev": "eea080a73e801baf990bdc2b0800759a86408b27a5d0d1bdbf0a9342391c5b9f",
+    "test": "cdb51c91cce5d849d863c550f7a7e253e04aad72b5a1757f1b6979a4b7b3399c"
+  },
+  "teacher_grounding": {
+    "protocol": "quoted-pair-evidence-and-critic-v4.2",
+    "critic": "same frozen teacher; independent audit prompt; veto only; never relabel",
+    "max_new_tokens": 256,
+    "quote_coverage": "both annotated target mentions across cited excerpts; not proof of entailment"
+  },
+  "teacher_proposal": {
+    "max_new_tokens": 512,
+    "comparison": "teacher method comparison; control retains 256 tokens; not compute matched"
+  },
+  "baseline_inference_max_length": 16384,
+  "fewshot": {
+    "shots": 8,
+    "per_class": 4,
+    "order_seed": 3407,
+    "selection": "Shortest tokenized main-Train examples from eight distinct documents; fixed before Dev inference."
+  }
+}

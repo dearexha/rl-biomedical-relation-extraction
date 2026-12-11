@@ -1,0 +1,38 @@
+{
+  "protocol": "split-direct-sft-grpo-v1",
+  "split": {
+    "unit": "document",
+    "parts": ["A", "B"],
+    "max_pair_share_gap": 0.05,
+    "max_positive_share_gap": 0.02,
+    "rule": "Documents in descending pair count (ties by document ID) are assigned greedily to the part that minimises the normalised pair and positive imbalance; seed independent"
+  },
+  "sft": {
+    "part": "A",
+    "epochs": 1,
+    "learning_rate": 2e-05
+  },
+  "phases": {
+    "anneal": {"part": "A", "prompts_per_update": 4, "grpo": false, "beta": null, "parent": "sft"},
+    "continued": {"part": "B", "prompts_per_update": 16, "grpo": false, "beta": null, "parent": "anneal"},
+    "grpo": {"part": "B", "prompts_per_update": 16, "grpo": true, "beta": 0.01, "parent": "anneal"},
+    "grpo_nokl": {"part": "B", "prompts_per_update": 16, "grpo": true, "beta": 1e-09, "parent": "anneal"}
+  },
+  "continuation_learning_rate": 5e-06,
+  "probe": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "min_mixed_group_fraction": 0.05
+  },
+  "kl_hard_stop": null,
+  "behaviour_stop": {
+    "window_updates": 20,
+    "max_invalid_fraction": 0.05,
+    "predicted_relation_share": [0.05, 0.6]
+  },
+  "dev_checkpoints": 3,
+  "gpu_jobs": 2,
+  "primary_endpoint": "Final update of each continuation. Quartile checkpoints are reported as a trajectory and never selected.",
+  "grpo_nokl_note": "beta 1e-9 keeps the frozen-parent KL measured on the same code path while its penalty is numerically negligible; it is not an exact beta 0 run.",
+  "test_inference": false
+}

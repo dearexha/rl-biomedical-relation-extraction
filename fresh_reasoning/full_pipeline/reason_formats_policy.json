@@ -1,0 +1,48 @@
+{
+  "protocol": "formats-label-first-3408-zero-shot-v1",
+  "experiment": "formats",
+  "approved": "Owner approval 2026-11-23: complete the format comparison E1 with label-first SFT 1 for seed 3408 (same recipe as seed 3407), and score the original model zero-shot on Dev in the direct format as a frame of reference; Dev only, no smoke jobs",
+  "question": "Do direct, label-first and reasoning-first SFT on half A differ when only the output format differs (same pairs, order, epoch, learning rate and seed), on both seeds? And where does the untrained model stand?",
+  "seed": 3408,
+  "seeds": [3408],
+  "arms": {
+    "label_first": "decision then reasoning"
+  },
+  "loss_weights": {
+    "answer": 1.0,
+    "explanation": 0.25,
+    "evidence": 0.0
+  },
+  "sampling": {
+    "group_size": 8,
+    "temperature": 1.0,
+    "max_new_tokens": 256,
+    "hinted_samples": 4
+  },
+  "smoke_required": false,
+  "sft": {
+    "part": "A",
+    "epochs": 1,
+    "learning_rate": 2e-05,
+    "targets": "Stage-0 traces of half A from loop part 1, the targets of label-first and reasoning-first SFT 1 of seed 3407 and of reasoning-first SFT 1 of seed 3408 (plateau run)",
+    "same_as": "Label-first SFT 1 of seed 3407 (loop part 1): same targets, one epoch, learning rate, LoRA settings and loss weights; only the seed differs"
+  },
+  "expected_order_sha256_prefix": {
+    "3407": "7b2be41ecdb2",
+    "3408": "b394daa8f434"
+  },
+  "zero_shot": {
+    "model": "original Qwen3-4B, no adapter",
+    "arm": "direct",
+    "split": "dev",
+    "decoding": "greedy, 256 new tokens, as every Dev evaluation",
+    "seed": 3407
+  },
+  "formats": ["direct", "label_first", "think"],
+  "comparisons": "Per seed, paired document bootstrap on Dev: label-first minus direct, reasoning-first minus direct, reasoning-first minus label-first",
+  "rule": "Dev only: no Test and no BC8 inference. Nothing is selected by this package.",
+  "rubric": "Unchanged SYSTEM text of fresh_reasoning/targets.py",
+  "test_inference": false,
+  "gpu_jobs": 2,
+  "priority": 0
+}

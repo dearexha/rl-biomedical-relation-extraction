@@ -1,0 +1,25 @@
+{
+  "protocol": "frozen-direct-final-evaluation-v1",
+  "approved": "Owner approval 2026-11-13, before any Test or BC8 inference of these models",
+  "splits": ["test", "bc8"],
+  "seeds": [3407, 3408],
+  "models": {
+    "A": {
+      "role": "primary",
+      "description": "All official Train pairs, five SFT epochs; epoch 5 chosen by the registered mean-Dev rule before this evaluation",
+      "source": "train_direct_{seed}/epochs/epoch_5/adapter",
+      "dev_journal": "dev_direct_{seed}_epoch_5"
+    },
+    "B": {
+      "role": "secondary",
+      "description": "Model A plus one additional SFT pass over all Train pairs at learning rate 5e-6 (recovery DAG 145571 control arm); added after Dev inspection, Dev gain not significant",
+      "source": "train_continued_{seed}/adapter",
+      "dev_journal": "dev_continued_{seed}"
+    }
+  },
+  "rule": "Both models and both seeds are reported, whatever their Test or BC8 scores. Neither score is used to choose between A and B, to change any setting, or to design or select stage 2. Stage 2 is designed and selected on Dev only and receives its own single Test evaluation at the end.",
+  "max_context": 4096,
+  "max_new_tokens": 256,
+  "bc8_policy": "BioCreative VIII BioRED test set (400 documents). Gold relations whose entity is unannotated, self-pairs and relations to entities with identifier '-' have no candidate and count as false negatives; one title-only record is accepted. The released BioRED scorer cannot read relations to unannotated entities, so those are withheld from its input and added to its false negatives; all counts must reconcile exactly.",
+  "test_history": "Earlier, different models were evaluated on the official Test set (the October marked two-logit classifier, 77.2707% mean Relation F1; older curated-set runs). Those results informed the project's direction, so Test is not a pristine holdout for the project as a whole; these two models themselves have never been evaluated on Test or BC8."
+}

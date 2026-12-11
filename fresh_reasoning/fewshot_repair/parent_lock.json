@@ -1,0 +1,12 @@
+{
+  "origin": "/cephfs/user/s07drexh/rl_biored/fresh_reasoning/runs/fewshot_restart_v1_q3w7iend",
+  "files": {
+    "teacher/rows.jsonl": "a0347d2b7f64728a146bbb23fa161f2d901c0282466dad633a69cb5b0c6d1b96",
+    "teacher/signature.json": "4a330c980b90909d517076955b7015824ebd4bf554a18bee942ffaae7846a8e6",
+    "teacher/completed.json": "4b39455c7dfbfadbe8726e06218d3c03f924c053e8d224190d56ccabb5663bcf",
+    "frozen/manifest.json": "400f7b93c02b1088ff3c3332cbb001c4e5660b7d12de843c33b3a82cd26b41b9",
+    "frozen/train.json": "abd11b1e0507ebaa6adaaad9e2b304e55f2d1d1fdcddafe9bbf2656a669c80a1",
+    "frozen/demonstrations.json": "24255e7b061f7e23e875bf46b28baf0990484ab009a8e3c955b350254c4fe82e",
+    "selection_diagnostics.json": "32a06028ae2cc0464a2196510aa23dd454c0d0b8a4e8fc9ed4b917172ce92914"
+  }
+}

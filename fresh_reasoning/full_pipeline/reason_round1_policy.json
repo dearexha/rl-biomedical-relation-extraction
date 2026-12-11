@@ -1,0 +1,31 @@
+{
+  "protocol": "reason-round1-final-v1",
+  "experiment": "round1",
+  "approved": "Owner request 2026-11-29: evaluate the final models of round 1 of the reasoning-first loop on Test and BioCreative VIII, so that round 1 has final scores like rounds 2 and 3; evaluation only, no training, no smoke jobs",
+  "question": "Test and BC8 scores of SFT 1, Control 1 and GRPO 1 (both seeds), the round-1 models of the reasoning-first loop",
+  "seed": 3407,
+  "seeds": [3407, 3408],
+  "arms": {
+    "think": "reasoning then decision"
+  },
+  "models": {
+    "sft": "SFT 1: reasoning-first SFT on half A, one epoch (seed 3407 from loop part 1, seed 3408 from the plateau run)",
+    "control": "Control 1 at update 682: the matched SFT control on half B, first pass of the plateau run",
+    "grpo": "GRPO 1 at update 682: seed 3407 the GRPO rerun (copied into the plateau run), seed 3408 the first pass of the plateau run"
+  },
+  "selection": {
+    "points": [171, 342, 513, 682],
+    "rule": "The final model of GRPO and of its control is the scored checkpoint with the highest Dev F1 among updates 171, 342, 513 and 682, earliest on ties, as in rounds 2 and 3. The import stops if this is not update 682, the checkpoint this package evaluates."
+  },
+  "identity": "Each file of an adapter must have the hash recorded for that file in the signature of the Dev journal it is reported with; the journal may list extra files only under ref/ (the frozen KL reference that a final GRPO adapter keeps and its export of the same update does not; inference loads only the top-level adapter files). No Dev evaluation is repeated",
+  "bender": "v3 (2026-11-29): the same evaluation can also run on Bender (bender/submit_round1.py) from copies of the needed BAF files, because no BAF GPU was free; the base model is compared by its files, not its path. Owner decision: the first complete report is the one used.",
+  "revision": "v2 (2026-11-29): v1 required identical file lists and stopped at GRPO 1 of seed 3407, whose Dev journal was scored on the final adapter with ref/; weights and every other file are identical to the exported update 682. No Test or BC8 inference ran in v1.",
+  "final": {
+    "splits": ["test", "bc8"],
+    "decoding": "greedy, 256 new tokens, as every evaluation"
+  },
+  "rule": "Evaluation only. The six models are fixed before any Test or BC8 inference and nothing is selected by Test or BC8. Added after the results of rounds 2 and 3 and of the plateau run were known; all six models are reported whatever they show.",
+  "test_inference": true,
+  "gpu_jobs": 2,
+  "priority": -5
+}
